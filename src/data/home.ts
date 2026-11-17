@@ -32,6 +32,7 @@ export type ContactItem = {
   copyLabel: string;
   actionLabel: string;
   actionIcon: string;
+  analyticsEvent: 'contact_email_click' | 'contact_phone_click';
 };
 
 export const homeHero = {
@@ -104,6 +105,7 @@ export const homeContact = {
       copyLabel: '複製郵件',
       actionLabel: '前往寄件',
       actionIcon: '/Image/Home/contact/envelope.svg',
+      analyticsEvent: 'contact_email_click',
     },
     {
       title: '聯絡電話',
@@ -113,6 +115,7 @@ export const homeContact = {
       copyLabel: '複製號碼',
       actionLabel: '撥打電話',
       actionIcon: '/Image/Home/contact/phone.svg',
+      analyticsEvent: 'contact_phone_click',
     },
   ] satisfies ContactItem[],
 };

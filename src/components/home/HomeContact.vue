@@ -5,12 +5,20 @@ import AppButton from '../AppButton.vue';
 import AppSectionHeading from '../AppSectionHeading.vue';
 import AppToast from '../AppToast.vue';
 import { withBase } from '../../utils/basePath';
+import { trackAnalyticsEvent } from '../../utils/analytics';
 
 const copiedValue = ref('');
 let resetTimer: ReturnType<typeof setTimeout> | undefined;
 
 function iconStyle(src: string): Record<string, string> {
   return { '--contact-icon': `url("${withBase(src)}")` };
+}
+
+function trackContactClick(item: (typeof homeContact.items)[number]) {
+  trackAnalyticsEvent(item.analyticsEvent, {
+    contact_method: item.analyticsEvent === 'contact_email_click' ? 'email' : 'phone',
+    link_text: item.actionLabel,
+  });
 }
 
 async function copyContact(value: string) {
@@ -82,6 +90,7 @@ async function copyContact(value: string) {
               size="s"
               fit-content
               class="home-contact__button"
+              @click="trackContactClick(item)"
             >
               <template #icon>
                 <span

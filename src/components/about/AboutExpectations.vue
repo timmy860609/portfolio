@@ -2,6 +2,14 @@
 import AppButton from '../AppButton.vue';
 import AppSectionHeading from '../AppSectionHeading.vue';
 import { aboutExpectations } from '../../data/about';
+import { trackAnalyticsEvent } from '../../utils/analytics';
+
+function trackResumeDownload() {
+  trackAnalyticsEvent('resume_download', {
+    file_name: aboutExpectations.resumeDownload,
+    link_text: '下載簡歷',
+  });
+}
 </script>
 
 <template>
@@ -37,6 +45,7 @@ import { aboutExpectations } from '../../data/about';
           variant="primary"
           fit-content
           class="about-expectations__button"
+          @click="trackResumeDownload"
         >
           下載簡歷
         </AppButton>
