@@ -4,6 +4,7 @@ import ArticleDetailContent from '../../components/articles/detail/ArticleDetail
 import ArticleImageGallery from '../../components/articles/detail/ArticleImageGallery.vue';
 import ArticleGalleryEffects from '../../components/articles/detail/ArticleGalleryEffects.astro';
 import ArticlePagination from '../../components/articles/detail/ArticlePagination.vue';
+import GoTopButton from '../../components/GoTopButton.vue';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {
   articles,
@@ -41,4 +42,5 @@ const pagination = getArticlePagination(article.slug);
     </>
   )}
   <ArticlePagination {...pagination} />
+  <GoTopButton client:load />
 </BaseLayout>
