@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import GoTopButton from '../../components/project/GoTopButton.vue';
 import HiringDetail from '../../components/project/HiringDetail.vue';
 import MarketingCollectionDetail from '../../components/project/MarketingCollectionDetail.vue';
 import MobileBankDetail from '../../components/project/MobileBankDetail.vue';
@@ -156,5 +157,6 @@ const optimizedProjectImages = await loadOptimizedProjectImages(
       optimizedImages={optimizedProjectImages}
     />
   )}
+  <GoTopButton client:load />
   <ProjectScrollEffects client:idle />
 </BaseLayout>
