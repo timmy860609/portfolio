@@ -9,9 +9,12 @@ export const smartFitnessAssetPath = '/Image/Project/smart-fitness-detail';
 const smartFitnessProject = projectsBySlug['smart-fitness'];
 
 export const smartFitnessHero = {
+  overview: '智慧健身App體驗設計',
+  challenge: '整合數位服務與實體場域',
+  outcome: '實際導入新加坡與台灣智慧無人健身場域',
   tags: smartFitnessProject.tags,
   title: smartFitnessProject.detailTitle ?? smartFitnessProject.title,
-  year: '2022',
+  year: '2022/02 -2022/06',
   showAction: false,
 };
 

@@ -13,9 +13,12 @@ export const openAccountCover = {
 };
 
 export const openAccountHero = {
+  overview: '優化開戶流程與驗證邏輯',
+  challenge: '複雜驗證規則與身分條件整合',
+  outcome: '重新規劃開戶路徑並統一操作規則',
   tags: openAccountProject.tags,
   title: openAccountProject.detailTitle ?? openAccountProject.title,
-  year: '2024',
+  year: '2024/4-7',
   showAction: true,
   actionLabel: '前往網站',
   actionHref: 'https://pse.is/9mgrzs',

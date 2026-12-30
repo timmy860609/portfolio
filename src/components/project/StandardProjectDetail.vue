@@ -3,6 +3,7 @@ import { provide } from 'vue';
 import type {
   ProjectContentSectionData,
   ProjectGoalItem,
+  ProjectHeroData,
   ProjectPaginationData,
 } from '../../types/project';
 import ProjectContentSection from './ProjectContentSection.vue';
@@ -24,15 +25,6 @@ type CoverData = {
   loading?: 'eager' | 'lazy';
 };
 
-type HeroData = {
-  tags: string[];
-  title: string;
-  year?: string;
-  showAction?: boolean;
-  actionLabel?: string;
-  actionHref?: string;
-};
-
 type GoalsData = {
   title: string;
   introduction: string;
@@ -51,7 +43,7 @@ type GoalsData = {
 
 const props = withDefaults(defineProps<{
   cover: CoverData;
-  hero: HeroData;
+  hero: ProjectHeroData;
   goals: GoalsData;
   sections: ProjectContentSectionData[];
   pagination: ProjectPaginationData;

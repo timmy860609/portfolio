@@ -12,9 +12,12 @@ export const hiringCover = {
 };
 
 export const hiringHero = {
+  overview: '整合集團正職與實習招募資訊',
+  challenge: '協助求職者比較各公司的申請條件',
+  outcome: '簡化複雜招募需求，建立清晰求職路徑',
   tags: hiringProject.tags,
   title: hiringProject.detailTitle ?? hiringProject.title,
-  year: '2025',
+  year: '2025/10-2026/01',
   showAction: true,
   actionLabel: '前往網站',
   actionHref: 'https://pse.is/9mgr32',

@@ -2,16 +2,14 @@
 import {
   marketingCollectionCover,
   marketingProjects,
-  marketingCollectionYear,
+  marketingHero,
 } from '../../data/project/marketingProjects';
 import { getProjectPagination } from '../../data/project/projectPagination';
-import { projectsBySlug } from '../../data/projects';
 import MarketingProjectCard from './MarketingProjectCard.vue';
 import ProjectCover from './ProjectCover.vue';
 import ProjectDetailHero from './ProjectDetailHero.vue';
 import ProjectPagination from './ProjectPagination.vue';
 
-const project = projectsBySlug['insurance-marketing'];
 const pagination = getProjectPagination('insurance-marketing');
 </script>
 
@@ -19,11 +17,7 @@ const pagination = getProjectPagination('insurance-marketing');
   <article class="marketing-detail">
     <ProjectCover v-bind="marketingCollectionCover" />
 
-    <ProjectDetailHero
-      :tags="project.tags"
-      :title="project.title"
-      :year="marketingCollectionYear"
-    />
+    <ProjectDetailHero v-bind="marketingHero" />
 
     <section
       class="marketing-content detail-content-layout"

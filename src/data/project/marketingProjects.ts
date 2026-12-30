@@ -1,3 +1,5 @@
+import { projectsBySlug } from '../projects';
+
 export type MarketingProject = {
   title: string;
   description: string;
@@ -14,7 +16,16 @@ export const marketingCollectionCover = {
   height: 1440,
 };
 
-export const marketingCollectionYear = '2022–2026';
+const marketingProject = projectsBySlug['insurance-marketing'];
+
+export const marketingHero = {
+  overview: '依業務需求設計與開發一頁式行銷網頁',
+  challenge: '0-1完成網站設計與開發，並協助交測上架',
+  outcome: '為集團完成並上線15+行銷網頁活專案',
+  title: marketingProject.title,
+  tags: marketingProject.tags,
+  year: '2022–2026',
+};
 
 export const marketingProjects: MarketingProject[] = [
   {

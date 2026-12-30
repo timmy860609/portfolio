@@ -3,10 +3,14 @@ import { projectsBySlug } from '../projects';
 const mobileBankProject = projectsBySlug['mobile-bank-2'];
 
 export const mobileBankHero = {
+  overview: '針對行動銀行進行全面改版',
+  challenge: '重整複雜金融服務與服務架構',
+  outcome: '優化核心服務並建立設計系統',
   tags: mobileBankProject.tags,
-  title: mobileBankProject.detailTitle ?? mobileBankProject.title,
+  title: mobileBankProject.title,
+  year: '2022/09 – 2025/02',
   showAction: true,
-  actionLabel: '前往網頁',
+  actionLabel: '前往網站',
   actionHref:
     'https://www.yuantabank.com.tw/bankwebIMG/event/Bank_Act2025/MobileBankingAPP/',
 };

@@ -13,9 +13,12 @@ export const hrOfficialCover = {
 };
 
 export const hrOfficialHero = {
+  overview: '重構人力資源網視覺與使用體驗',
+  challenge: '整合集團的招募及培訓資訊',
+  outcome: '優化資訊閱讀層級並統一集團品牌體驗',
   tags: hrOfficialProject.tags,
   title: hrOfficialProject.detailTitle ?? hrOfficialProject.title,
-  year: '2025',
+  year: '2025/8',
   showAction: true,
   actionLabel: '前往網站',
   actionHref: 'https://pse.is/9mgr5x',

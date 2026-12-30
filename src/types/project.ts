@@ -1,3 +1,15 @@
+export type ProjectHeroData = {
+  tags: string[];
+  title: string;
+  year: string;
+  overview: string;
+  challenge: string;
+  outcome: string;
+  showAction?: boolean;
+  actionLabel?: string;
+  actionHref?: string;
+};
+
 export type ProjectImage = {
   src: string;
   alt: string;

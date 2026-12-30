@@ -13,6 +13,9 @@ export const iotGatewayCover = {
 };
 
 export const iotGatewayHero = {
+  overview: '優化後台系統於行動裝置之體驗',
+  challenge: '降低IoT資訊的理解與操作成本',
+  outcome: '建立以行動裝置快速部署場域的管理介面',
   tags: iotGatewayProject.tags,
   title: iotGatewayProject.detailTitle ?? iotGatewayProject.title,
   year: '2021',

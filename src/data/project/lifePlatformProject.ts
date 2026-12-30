@@ -13,9 +13,12 @@ export const lifePlatformCover = {
 };
 
 export const lifePlatformHero = {
+  overview: '建立全新保險溝通平台',
+  challenge: '讓讀者理解保險術語與自身需求的關聯',
+  outcome: '建立品牌角色，以情境說明快速掌握重點',
   tags: lifePlatformProject.tags,
   title: lifePlatformProject.detailTitle ?? lifePlatformProject.title,
-  year: '2024',
+  year: '2025/5-7',
   showAction: false,
 };
 

@@ -13,9 +13,12 @@ export const jobPlatformCover = {
 };
 
 export const jobPlatformHero = {
+  overview: '優化集團履歷與招募申請流程',
+  challenge: '既有系統限制下改善操作體驗',
+  outcome: '兼顧舊系統整合與後續功能擴充',
   tags: jobPlatformProject.tags,
   title: jobPlatformProject.detailTitle ?? jobPlatformProject.title,
-  year: '2025',
+  year: '2025/6-8',
   showAction: false,
 };
 

@@ -13,10 +13,13 @@ export const vipMemberPlatformCover = {
 };
 
 export const vipMemberPlatformHero = {
+  overview: '優化平台品牌視覺與使用體驗',
+  challenge: '需兼顧資訊複雜度與操作一致性',
+  outcome: '重塑平台視覺並強化會員狀態辨識',
   tags: vipMemberPlatformProject.tags,
   title:
     vipMemberPlatformProject.detailTitle ?? vipMemberPlatformProject.title,
-  year: '2025',
+  year: '2025/8-9',
   showAction: true,
   actionLabel: '前往網站',
   actionHref: 'https://reurl.cc/gNDqvR',
