@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { ArticleDetailContentData } from '../../../data/articles';
-import ProjectContentSection from '../../project/ProjectContentSection.vue';
-import ProjectGoalsGrid from '../../project/ProjectGoalsGrid.vue';
+import ProjectContentSection from '../../projects/detail/ProjectContentSection.vue';
+import ProjectGoalsGrid from '../../projects/detail/ProjectGoalsGrid.vue';
 import ArticleFeatureCard from './ArticleFeatureCard.vue';
 
 defineProps<ArticleDetailContentData>();

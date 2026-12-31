@@ -8,7 +8,7 @@ from pathlib import Path
 ffmpeg = os.environ.get('FFMPEG', 'ffmpeg')
 sources = sorted(Path('source-media/project-videos').rglob('*.mov'))
 for source in sources:
-    output = Path('public/Video') / source.parent.name
+    output = Path('public/videos') / source.parent.name
     output.mkdir(parents=True, exist_ok=True)
     for width, rate in [(768, '900k'), (1280, '1800k')]:
         target = output / f'{source.stem}-{width}.mp4'

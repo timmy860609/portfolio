@@ -18,7 +18,7 @@ defineEmits<{
     @click="$emit('click')"
   >
     <img
-      :src="withBase(`/Image/Home/featured-projects/arrow-${direction}.svg`)"
+      :src="withBase(`/images/home/featured-projects/arrow-${direction}.svg`)"
       alt=""
     />
   </button>

@@ -1,6 +1,6 @@
 import type { ArticleDetailContentData } from '../types';
 
-const imageRoot = '/Image/Articles/tpvl-web';
+const imageRoot = '/images/articles/tpvl-web';
 
 const image = (index: number, alt: string) => ({
   src: `${imageRoot}/pc-${index}.webp`,

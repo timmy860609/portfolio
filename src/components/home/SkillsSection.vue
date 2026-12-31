@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { skills } from '../../data/home';
 import SkillCard from './SkillCard.vue';
-import AppSectionHeading from '../AppSectionHeading.vue';
+import AppSectionHeading from '../common/AppSectionHeading.vue';
 </script>
 
 <template>

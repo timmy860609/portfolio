@@ -14,5 +14,5 @@ dist/
 artifacts/
 
 # Rebuilt from source images before dev/check/build
-public/Image/Responsive/
+public/generated/
 src/generated/

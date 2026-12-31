@@ -3,23 +3,12 @@ import type { ImageMetadata } from 'astro';
 import type { OptimizedProjectImages } from './projectImageAssets';
 
 const projectImageLoaders = import.meta.glob<{ default: ImageMetadata }>(
-  '../assets/project-details/**/*.webp',
+  '../generated/project-images/**/*.webp',
 );
 
-export const optimizedProjectFolders = {
-  'mobile-bank-2': 'mobile-bank-detail',
-  'smart-fitness': 'smart-fitness-detail',
-} as const;
-
-export type OptimizedProjectSlug = keyof typeof optimizedProjectFolders;
-
-export async function loadOptimizedProjectImages(
-  folder: (typeof optimizedProjectFolders)[OptimizedProjectSlug] | undefined,
-): Promise<OptimizedProjectImages> {
-  if (!folder) return {};
-
+export async function loadOptimizedProjectImages(folder: string): Promise<OptimizedProjectImages> {
   const matchingImages = Object.entries(projectImageLoaders).filter(([path]) =>
-    path.includes(`/project-details/${folder}/`),
+    path.includes(`/project-images/${folder}/`) && !path.endsWith('/featured.webp'),
   );
   const optimizedImages: OptimizedProjectImages = {};
 
@@ -54,7 +43,7 @@ export async function loadOptimizedProjectImages(
       .filter((value) => (value.transform.width ?? 0) <= 960)
       .map((value) => `${value.url} ${value.descriptor}`)
       .join(', ');
-    const originalPath = `/Image/Project/${folder}/${filename}`;
+    const originalPath = `/images/projects/${folder}/${filename}`;
 
     optimizedImages[originalPath] = {
       src: webp.src,

@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import ProjectPageHero from '../../components/project/ProjectPageHero.vue';
-import ProjectsGallery from '../../components/project/ProjectsGallery.vue';
+import ProjectPageHero from '../../components/projects/gallery/ProjectPageHero.vue';
+import ProjectsGallery from '../../components/projects/gallery/ProjectsGallery.vue';
+import { projects } from '../../data/projects';
 import { withBase } from '../../utils/basePath';
 ---
 
@@ -10,20 +11,15 @@ import { withBase } from '../../utils/basePath';
   description="Timmy Lee 的 UI/UX、數位金融、IoT、品牌視覺與會員服務設計案例。"
 >
   <Fragment slot="head">
-    <link
-      rel="preload"
-      as="image"
-      type="image/avif"
-      href={withBase('/Image/Optimized/project-covers/smart-fitness-960.avif')}
-      fetchpriority="high"
-    />
-    <link
-      rel="preload"
-      as="image"
-      type="image/avif"
-      href={withBase('/Image/Optimized/project-covers/mobile-bank-960.avif')}
-      fetchpriority="high"
-    />
+    {projects.filter(p => p.showInGallery !== false).slice(0, 2).map(project => (
+      <link
+        rel="preload"
+        as="image"
+        type="image/avif"
+        href={withBase(project.imageSmall.replace(/\.webp$/, '.avif'))}
+        fetchpriority="high"
+      />
+    ))}
   </Fragment>
   <ProjectPageHero />
   <ProjectsGallery client:visible />

@@ -3,7 +3,7 @@ import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import { aboutExperienceSection } from '../../data/about';
 import AboutExperienceCard from './AboutExperienceCard.vue';
 import AboutExperienceSummary from './AboutExperienceSummary.vue';
-import AppSectionHeading from '../AppSectionHeading.vue';
+import AppSectionHeading from '../common/AppSectionHeading.vue';
 
 const activeExperienceIndex = ref(0);
 const projectGroups = ref<HTMLElement[]>([]);

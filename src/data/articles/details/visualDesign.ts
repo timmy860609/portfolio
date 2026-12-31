@@ -1,6 +1,6 @@
 import type { ArticleDetailGalleryData } from '../types';
 
-const imageRoot = '/Image/Articles/visaul-deisgn';
+const imageRoot = '/images/articles/visual-design';
 
 const imageHeights: Record<number, number> = {
   1: 768,

@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import AppButton from '../common/AppButton.vue';
+import { projectsLink, resume } from '../../data/site';
 import { homeHero } from '../../data/home';
 import LogoPathAnimation from './LogoPathAnimation.vue';
 import { withBase } from '../../utils/basePath';
@@ -11,28 +13,28 @@ import { withBase } from '../../utils/basePath';
         <source
           media="(max-width: 767px)"
           type="image/avif"
-          :srcset="withBase('/Image/Home/kv-new/hero-bg_m.avif')"
+          :srcset="withBase('/images/home/kv-new/hero-bg_m.avif')"
         />
         <source
           media="(min-width: 768px) and (max-width: 1023px)"
           type="image/avif"
-          :srcset="withBase('/Image/Home/kv-new/hero-bg_p.avif')"
+          :srcset="withBase('/images/home/kv-new/hero-bg_p.avif')"
         />
         <source
           media="(min-width: 1024px)"
           type="image/avif"
-          :srcset="withBase('/Image/Home/kv-new/hero-bg_w.avif')"
+          :srcset="withBase('/images/home/kv-new/hero-bg_w.avif')"
         />
         <source
           media="(max-width: 767px)"
-          :srcset="withBase('/Image/Home/kv-new/hero-bg_m.webp')"
+          :srcset="withBase('/images/home/kv-new/hero-bg_m.webp')"
         />
         <source
           media="(min-width: 768px) and (max-width: 1023px)"
-          :srcset="withBase('/Image/Home/kv-new/hero-bg_p.webp')"
+          :srcset="withBase('/images/home/kv-new/hero-bg_p.webp')"
         />
         <img
-          :src="withBase('/Image/Home/kv-new/hero-bg_w.webp')"
+          :src="withBase('/images/home/kv-new/hero-bg_w.webp')"
           alt=""
           loading="eager"
           decoding="async"
@@ -45,6 +47,21 @@ import { withBase } from '../../utils/basePath';
           <LogoPathAnimation class="hero-kv__logo" :label="homeHero.logoAlt" />
           <h1 id="hero-tagline">{{ homeHero.tagline }}</h1>
         </div>
+        <p class="hero-kv__description">{{ homeHero.description }}</p>
+        <div class="hero-kv__actions">
+          <AppButton
+            :href="resume.href"
+            :download="resume.download"
+            variant="outline"
+            size="l"
+            fit-content
+          >
+            {{ resume.label }}
+          </AppButton>
+          <AppButton :href="projectsLink.to" variant="primary" size="l" fit-content>
+            {{ projectsLink.label }}
+          </AppButton>
+        </div>
       </div>
 
       <a
@@ -52,10 +69,10 @@ import { withBase } from '../../utils/basePath';
         href="#featured-projects"
         aria-label="向下捲動至代表專案"
       >
-        <span class="hero-kv__scroll-track" aria-hidden="true">
-          <span class="hero-kv__scroll-dot"></span>
-        </span>
-        <span class="hero-kv__scroll-label">Scroll</span>
+        <span aria-hidden="true">Scroll</span>
+        <svg width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true">
+          <path d="M2 2.5 10 9l8-6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
       </a>
     </div>
   </section>
@@ -139,114 +156,77 @@ import { withBase } from '../../utils/basePath';
   white-space: nowrap;
 }
 
+.hero-kv__actions {
+  display: flex;
+  gap: 11px;
+  margin-top: clamp(28px, 3vw, 48px);
+}
+
+.hero-kv__description {
+  color: var(--color-text-secondary);
+  font-size: clamp(18px, 1.4vw, 20px);
+  line-height: 1.5;
+  margin: 8px 0 0;
+  text-align: center;
+  text-wrap: balance;
+}
+
 .hero-kv__scroll-cue {
   align-items: center;
-  bottom: clamp(36px, 4.5svh, 52px);
-  color: #1f1f1f;
+  bottom: clamp(24px, 4svh, 44px);
+  color: var(--color-text-primary);
   display: flex;
   flex-direction: column;
-  gap: 0;
+  font-size: 12px;
+  font-weight: var(--font-weight-medium);
+  gap: 8px;
   left: 50%;
-  padding: 8px 20px 4px;
+  letter-spacing: 0.12em;
+  line-height: 1.25;
+  padding: 10px 18px;
   position: absolute;
   text-decoration: none;
-  transition: color 180ms ease;
   transform: translateX(-50%);
   z-index: 3;
 }
 
-.hero-kv__scroll-label {
-  font-size: clamp(13px, 1.05vmin, 15px);
-  font-weight: var(--font-weight-semibold);
-  letter-spacing: 0.28em;
-  line-height: 1;
-  margin-top: clamp(12px, 1.4vmin, 16px);
-  padding-left: 0.28em;
-  text-transform: uppercase;
+.hero-kv__scroll-cue span,
+.hero-kv__scroll-cue svg {
+  opacity: 0.76;
+  transition: opacity 180ms ease;
 }
 
-.hero-kv__scroll-track {
-  background: linear-gradient(
-    to bottom,
-    rgb(31 31 31 / 72%) 0%,
-    rgb(31 31 31 / 72%) 70%,
-    rgb(31 31 31 / 0%) 100%
-  );
-  display: block;
-  height: clamp(64px, 8vmin, 82px);
-  position: relative;
-  width: 1px;
+.hero-kv__scroll-cue span {
+  padding-left: 0.12em;
 }
 
-.hero-kv__scroll-dot {
-  animation: scroll-cue-dot 2.8s cubic-bezier(0.49, -0.01, 0.46, 1) infinite;
-  background: #00d3f8;
-  border-radius: 50%;
-  box-shadow: 0 0 10px rgb(0 211 248 / 85%);
-  display: block;
-  height: 8px;
-  left: 50%;
-  position: absolute;
-  top: 0;
-  transform: translateX(-50%);
-  width: 8px;
+@media (prefers-reduced-motion: no-preference) {
+  .hero-kv__scroll-cue svg {
+    animation: scroll-hint 2.8s ease-in-out infinite;
+  }
+}
+
+@keyframes scroll-hint {
+  0%, 60%, 100% {
+    transform: translateY(0);
+  }
+
+  80% {
+    transform: translateY(4px);
+  }
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .hero-kv__scroll-cue:hover {
-    color: #000;
-  }
-
-  .hero-kv__scroll-cue:hover .hero-kv__scroll-track {
-    background: linear-gradient(
-      to bottom,
-      rgb(31 31 31 / 92%) 0%,
-      rgb(31 31 31 / 92%) 70%,
-      rgb(31 31 31 / 0%) 100%
-    );
+  .hero-kv__scroll-cue:hover :is(span, svg) {
+    opacity: 1;
   }
 }
 
 .hero-kv__scroll-cue:focus-visible {
-  outline: 3px solid #323232;
-  outline-offset: 4px;
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 8px;
 }
-
-@keyframes scroll-cue-dot {
-  0% {
-    height: 0;
-    opacity: 0;
-    top: 0;
-    width: 0;
-  }
-
-  20% {
-    height: 8px;
-    opacity: 1;
-    top: 0;
-    width: 8px;
-  }
-
-  45% {
-    height: 10px;
-    opacity: 1;
-    width: 10px;
-  }
-
-  70% {
-    height: 8px;
-    opacity: 1;
-    width: 8px;
-  }
-
-  100% {
-    height: 0;
-    opacity: 0;
-    top: 100%;
-    width: 0;
-  }
-}
-
 
 @media (max-width: 1024px) {
   .hero-kv__content {
@@ -259,6 +239,10 @@ import { withBase } from '../../utils/basePath';
 
   .hero-kv__brand h1 {
     font-size: clamp(22px, 3.2vw, 32px);
+  }
+
+  .hero-kv__description {
+    font-size: clamp(16px, 1.8vw, 18px);
   }
 
 }
@@ -275,8 +259,12 @@ import { withBase } from '../../utils/basePath';
   }
 
   .hero-kv__content {
-    top: 36%;
-    width: calc(100% - 40px);
+    width: 100%;
+  }
+
+  .hero-kv__brand,
+  .hero-kv__description {
+    max-width: calc(100% - 40px);
   }
 
   .hero-kv__brand {
@@ -284,33 +272,37 @@ import { withBase } from '../../utils/basePath';
   }
 
   .hero-kv__brand h1 {
-    font-size: clamp(17px, 4.5vw, 22px);
+    font-size: clamp(20px, 4.5vw, 22px);
     letter-spacing: 0.07em;
+    text-wrap: balance;
     white-space: normal;
   }
 
-  .hero-kv__scroll-cue {
-    bottom: clamp(26px, 3.6svh, 38px);
-    padding-inline: 18px;
+  .hero-kv__actions {
+    margin-top: clamp(24px, 4svh, 36px);
+    padding-inline: 16px;
+    width: 100%;
   }
 
-  .hero-kv__scroll-label {
-    font-size: 12px;
+  .hero-kv__actions .app-button {
+    flex: 1 1 0;
+    max-width: none;
+    padding-block: 8px;
   }
 
-  .hero-kv__scroll-track {
-    height: clamp(54px, 7svh, 68px);
+  .hero-kv__description {
+    font-size: clamp(14px, 3.5vw, 16px);
+    text-wrap: wrap;
   }
-
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .hero-kv__scroll-dot {
-    animation: none;
-    height: 8px;
-    opacity: 1;
-    top: 42%;
-    width: 8px;
+@media (min-width: 768px) and (max-height: 700px) {
+  .hero-kv__actions {
+    margin-top: 24px;
+  }
+
+  .hero-kv__content {
+    top: 23%;
   }
 }
 </style>

@@ -70,3 +70,36 @@ export type ProjectContentSectionData = {
   imageFit?: 'natural' | 'cover';
   imageHeight?: number;
 };
+
+type CoverData = {
+  src: string;
+  mobileSrc?: string;
+  alt: string;
+  width?: number;
+  height?: number;
+  loading?: 'eager' | 'lazy';
+};
+
+type GoalsData = {
+  title: string;
+  introduction: string;
+  goals: ProjectGoalItem[];
+  challenges?: string[];
+  conclusion?: string;
+  conclusionPosition?: 'before' | 'after';
+  density?: 'default' | 'compact';
+  backgroundColor?: string;
+  backgroundImage?: string;
+  accentColor?: string;
+  accentGradient?: string;
+  headingColor?: string;
+  textColor?: string;
+};
+
+export type StandardProjectData = {
+  cover: CoverData;
+  hero: ProjectHeroData;
+  goals: GoalsData;
+  sections: ProjectContentSectionData[];
+  goalsAfterFirstSection?: boolean;
+};

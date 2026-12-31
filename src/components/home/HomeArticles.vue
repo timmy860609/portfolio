@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { homeArticles } from '../../data/articles';
-import AppButton from '../AppButton.vue';
-import AppSectionHeader from '../AppSectionHeader.vue';
+import AppButton from '../common/AppButton.vue';
+import AppSectionHeader from '../common/AppSectionHeader.vue';
 import { withBase } from '../../utils/basePath';
 </script>
 
@@ -31,7 +31,7 @@ import { withBase } from '../../utils/basePath';
       <div class="home-articles__content">
         <figure class="home-articles__visual">
           <img
-            :src="withBase('/Image/Home/creative-journal/creative-cover.webp')"
+            :src="withBase('/images/home/creative-journal/creative-cover.webp')"
             alt="響應式網頁與視覺設計工具插畫"
             width="1704"
             height="984"

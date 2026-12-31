@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import AppButton from '../AppButton.vue';
-import AppSectionHeading from '../AppSectionHeading.vue';
+import AppButton from '../common/AppButton.vue';
+import AppSectionHeading from '../common/AppSectionHeading.vue';
 import { aboutExpectations } from '../../data/about';
 import { trackAnalyticsEvent } from '../../utils/analytics';
 
@@ -82,7 +82,7 @@ function trackResumeDownload() {
 }
 
 .about-expectations__card p {
-  color: #737373;
+  color: var(--color-text-secondary);
   font-size: var(--font-size-body-small);
   line-height: 1.6;
   margin: 0;

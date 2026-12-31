@@ -1,7 +1,9 @@
+import { projects } from './projects';
+
 export type FeaturedProjectContent = {
   title: string;
   tags: string[];
-  imageKey: 'mobile-bank' | 'smart-fitness' | 'hiring-web' | 'iot-backend' | 'life-web';
+  slug: string;
   href: string;
 };
 
@@ -14,7 +16,7 @@ export type OptimizedImage = {
   height: number;
 };
 
-export type FeaturedProject = Omit<FeaturedProjectContent, 'imageKey'> & {
+export type FeaturedProject = Omit<FeaturedProjectContent, 'slug'> & {
   image: OptimizedImage;
 };
 
@@ -39,40 +41,18 @@ export const homeHero = {
   logo: '/WebCI/ci-logo.svg',
   logoAlt: 'Timmy Lee',
   tagline: '以設計梳理體驗，用前端實現細節',
+  description: '具備5年數位產品設計經驗，兼顧設計與前端實作能力',
 };
 
-export const featuredProjects: FeaturedProjectContent[] = [
-  {
-    title: '全新行動銀行 2.0',
-    tags: ['UI/UX', '視覺設計'],
-    imageKey: 'mobile-bank',
-    href: '/projects/mobile-bank-2',
-  },
-  {
-    title: '智慧健身膠囊 App',
-    tags: ['UI/UX'],
-    imageKey: 'smart-fitness',
-    href: '/projects/smart-fitness',
-  },
-  {
-    title: '2026 人才招募網',
-    tags: ['UI/UX', '前端開發'],
-    imageKey: 'hiring-web',
-    href: '/projects/hiring-2026',
-  },
-  {
-    title: '智慧閘道器後台系統',
-    tags: ['UI/UX'],
-    imageKey: 'iot-backend',
-    href: '/projects/iot-backend',
-  },
-  {
-    title: '保足感平台',
-    tags: ['UI/UX', '視覺設計'],
-    imageKey: 'life-web',
-    href: '/projects/vip-platform',
-  },
-];
+export const featuredProjects: FeaturedProjectContent[] = projects
+  .filter((project) => project.featuredOrder != null && project.showInGallery !== false)
+  .sort((a, b) => a.featuredOrder! - b.featuredOrder!)
+  .map(({ slug, title, featuredTitle, tags }) => ({
+    slug,
+    title: featuredTitle ?? title,
+    tags,
+    href: `/projects/${slug}`,
+  }));
 
 export const skills: Skill[] = [
   {
@@ -104,7 +84,7 @@ export const homeContact = {
       href: 'mailto:timmyk408b@gmail.com',
       copyLabel: '複製郵件',
       actionLabel: '前往寄件',
-      actionIcon: '/Image/Home/contact/envelope.svg',
+      actionIcon: '/images/home/contact/envelope.svg',
       analyticsEvent: 'contact_email_click',
     },
     {
@@ -114,7 +94,7 @@ export const homeContact = {
       href: 'tel:0962002655',
       copyLabel: '複製號碼',
       actionLabel: '撥打電話',
-      actionIcon: '/Image/Home/contact/phone.svg',
+      actionIcon: '/images/home/contact/phone.svg',
       analyticsEvent: 'contact_phone_click',
     },
   ] satisfies ContactItem[],

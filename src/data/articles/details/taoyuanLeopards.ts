@@ -1,6 +1,6 @@
 import type { ArticleDetailContentData } from '../types';
 
-const imageRoot = '/Image/Articles/taoyuan-leopards';
+const imageRoot = '/images/articles/taoyuan-leopards';
 
 export const taoyuanLeopardsContent: ArticleDetailContentData = {
   sections: [

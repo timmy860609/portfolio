@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue';
 import type { FeaturedProject } from '../../data/home';
-import AppButton from '../AppButton.vue';
-import AppSectionHeader from '../AppSectionHeader.vue';
+import AppButton from '../common/AppButton.vue';
+import AppSectionHeader from '../common/AppSectionHeader.vue';
 import CarouselArrow from './CarouselArrow.vue';
 import ProjectCard from './ProjectCard.vue';
 

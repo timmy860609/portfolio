@@ -4,9 +4,17 @@ export type NavigationItem = {
   hidden?: boolean;
 };
 
+export const resume = {
+  label: '下載簡歷',
+  href: '/images/about/portfolio.pdf',
+  download: 'portfolio.pdf',
+};
+
+export const projectsLink = { label: '精選案例', to: '/projects' };
+
 const navigationItems: NavigationItem[] = [
   { label: '首頁', to: '/' },
-  { label: '精選案例', to: '/projects' },
+  projectsLink,
   { label: '專欄分享', to: '/articles' },
   { label: '關於我', to: '/about' },
 ];

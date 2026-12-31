@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { ProjectPaginationData } from '../../../types/project';
-import ProjectPagination from '../../project/ProjectPagination.vue';
+import ProjectPagination from '../../projects/detail/ProjectPagination.vue';
 
 defineProps<ProjectPaginationData>();
 </script>

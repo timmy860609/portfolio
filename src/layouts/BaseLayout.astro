@@ -1,10 +1,10 @@
 ---
-import AppHeader from '../components/AppHeader.vue';
-import Analytics from '../components/Analytics.astro';
-import VideoLoading from '../components/VideoLoading.astro';
-import ImageLoading from '../components/ImageLoading.astro';
-import PageTransition from '../components/PageTransition.astro';
-import SiteFooter from '../components/SiteFooter.vue';
+import AppHeader from '../components/layout/AppHeader.vue';
+import Analytics from '../components/layout/Analytics.astro';
+import VideoLoading from '../components/layout/VideoLoading.astro';
+import ImageLoading from '../components/layout/ImageLoading.astro';
+import PageTransition from '../components/layout/PageTransition.astro';
+import SiteFooter from '../components/layout/SiteFooter.vue';
 import { stripBase, withBase } from '../utils/basePath';
 import { ClientRouter } from 'astro:transitions';
 import '../styles/global.css';
@@ -25,8 +25,8 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
 const socialTitle = title;
 const socialImageAlt = 'Timmy Lee Portfolio — 青白色背景上的作品集品牌標誌';
 const socialImages = [
-  { path: '/Image/og-image/media-share_l.jpg', width: 2400, height: 1260 },
-  { path: '/Image/og-image/media-share_mjpg.jpg', width: 2160, height: 2160 },
+  { path: '/images/og/media-share_l.jpg', width: 2400, height: 1260 },
+  { path: '/images/og/media-share_mjpg.jpg', width: 2160, height: 2160 },
 ].map((image) => ({
   ...image,
   url: new URL(withBase(image.path), Astro.site ?? Astro.url).href,

@@ -18,7 +18,7 @@ export const articles: ArticleItem[] = [
     description:
       '以實體介面結合互動科技，把數位內容轉化成動手參與的學習體驗，提升幼兒學習時的趣味性！',
     tags: ['互動投影', '幼兒教育', '益智遊戲'],
-    cover: '/Image/Articles/article-cover/child-education.webp',
+    cover: '/images/articles/article-cover/child-education.webp',
     coverAlt: '幼兒圍繞互動投影桌進行益智學習遊戲',
     coverScale: 1.35,
     coverPosition: 'center 58%',
@@ -34,7 +34,7 @@ export const articles: ArticleItem[] = [
     description:
       '將 WCAG、報讀順序、Focus 狀態與開發標註整合為共用規範，讓無障礙從設計階段就能被直接採用。',
     tags: ['A11y', 'WCAG', 'Accessibility'],
-    cover: '/Image/Articles/article-cover/a11y-design.webp',
+    cover: '/images/articles/article-cover/a11y-design.webp',
     coverAlt: '視障用戶操作行動銀行無障礙介面',
     detailHero: {
       heading: '無障礙設計元件庫',
@@ -48,7 +48,7 @@ export const articles: ArticleItem[] = [
     description:
       '整合賽事資訊、球隊介紹、最新消息與票務資訊，打造兼具品牌形象與球迷互動體驗的官方網站。',
     tags: ['設計顧問', '專案溝通', '需求訪談'],
-    cover: '/Image/Articles/article-cover/tpvl-web.webp',
+    cover: '/images/articles/article-cover/tpvl-web.webp',
     coverAlt: '臺灣職業排球聯盟官網主視覺',
     detailHero: {
       heading: '臺灣職業排球聯盟官網',
@@ -62,7 +62,7 @@ export const articles: ArticleItem[] = [
     description:
       '從求學到工作，雖然我並非平面設計本科出身，仍參與了許多平面設計專案，也將視覺創作延伸為工作之外的興趣。',
     tags: ['Banner', 'EDM', '電子報'],
-    cover: '/Image/Articles/article-cover/visaul-design.webp',
+    cover: '/images/articles/article-cover/visaul-design.webp',
     coverAlt: 'Banner、EDM 與電子報等視覺設計作品拼貼',
     detailHero: {
       heading: '視覺設計合輯，不分類型一次奉上',
@@ -76,7 +76,7 @@ export const articles: ArticleItem[] = [
     description:
       '透過雲豹形象、競技感與球隊個性的整合，打造更具辨識度與延伸性的全新隊徽。',
     tags: ['Logo 設計', '體育行銷'],
-    cover: '/Image/Articles/article-cover/taoyuan-leopards.webp',
+    cover: '/images/articles/article-cover/taoyuan-leopards.webp',
     coverAlt: '桃園飛將雲豹品牌標誌設計',
     detailHero: {
       heading: '桃園飛將雲豹職業排球隊',

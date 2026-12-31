@@ -2,7 +2,7 @@
 import { onBeforeUnmount, onMounted, ref } from 'vue';
 import { aboutHero } from '../../data/about';
 import { withBase } from '../../utils/basePath';
-import AppSectionHeading from '../AppSectionHeading.vue';
+import AppSectionHeading from '../common/AppSectionHeading.vue';
 
 const parseStat = (value: string) => {
   const match = value.match(/^(\d+(?:\.\d+)?)(.*)$/);
@@ -80,10 +80,10 @@ onBeforeUnmount(() => {
       <picture class="about-hero__background" aria-hidden="true">
         <source
           media="(max-width: 767px)"
-          :srcset="withBase('/Image/About/about-hero-bg-mobile.webp')"
+          :srcset="withBase('/images/about/about-hero-bg-mobile.webp')"
         />
         <img
-          :src="withBase('/Image/About/about-hero-bg-desktop.webp')"
+          :src="withBase('/images/about/about-hero-bg-desktop.webp')"
           alt=""
           width="3840"
           height="1250"
@@ -129,7 +129,7 @@ onBeforeUnmount(() => {
             <img
               v-if="index < aboutHero.stats.length - 1"
               class="about-hero__stat-divider"
-              :src="withBase('/Image/About/hero-stat-divider.svg')"
+              :src="withBase('/images/about/hero-stat-divider.svg')"
               alt=""
             />
           </template>

@@ -1,6 +1,6 @@
 import type { ArticleDetailContentData } from '../types';
 
-const imageRoot = '/Image/Articles/a11y-system';
+const imageRoot = '/images/articles/a11y-system';
 
 const image = (fileName: string, alt: string) => ({
   src: `${imageRoot}/${fileName}`,

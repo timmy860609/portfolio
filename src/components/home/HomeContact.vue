@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { homeContact } from '../../data/home';
-import AppButton from '../AppButton.vue';
-import AppSectionHeading from '../AppSectionHeading.vue';
-import AppToast from '../AppToast.vue';
+import AppButton from '../common/AppButton.vue';
+import AppSectionHeading from '../common/AppSectionHeading.vue';
+import AppToast from '../common/AppToast.vue';
 import { withBase } from '../../utils/basePath';
 import { trackAnalyticsEvent } from '../../utils/analytics';
 
@@ -77,7 +77,7 @@ async function copyContact(value: string) {
                 <template #icon>
                   <span
                     class="home-contact__button-icon"
-                    :style="iconStyle('/Image/Home/contact/copy.svg')"
+                    :style="iconStyle('/images/home/contact/copy.svg')"
                   />
                 </template>
                 {{ item.copyLabel }}
@@ -158,7 +158,7 @@ async function copyContact(value: string) {
 }
 
 .home-contact__details p {
-  color: #737373;
+  color: var(--color-text-secondary);
   font-size: 20px;
   font-weight: var(--font-weight-bold);
   line-height: 1.5;

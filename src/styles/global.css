@@ -6,6 +6,7 @@
   --color-accent: #00d9ff;
   --color-surface-muted: #f3f3f3;
   --color-text-primary: #323232;
+  --color-text-secondary: #737373;
   --font-size-section-heading: 40px;
   --font-size-detail-heading: 40px;
   --font-size-content-heading: 28px;
@@ -115,7 +116,7 @@ main {
 }
 
 .app-card-description {
-  color: #737373;
+  color: var(--color-text-secondary);
   font-size: var(--content-body-font-size);
   line-height: 1.5;
   margin: 0;
