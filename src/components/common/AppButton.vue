@@ -103,7 +103,6 @@ withDefaults(
 
 .app-button--l {
   font-size: var(--font-size-item-heading);
-  font-weight: var(--font-weight-bold);
   padding: 15px 39px;
 }
 

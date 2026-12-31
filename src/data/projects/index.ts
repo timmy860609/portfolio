@@ -72,7 +72,7 @@ const entries: ProjectEntry[] = [
     title: '國際資產官方網站',
     category: '品牌視覺',
     tags: ['UI/UX', '前端開發'],
-    description: '改版國際資產官網，整合不動產銷售、都市更新與危老重建資訊，讓使用者更容易查找物件與諮詢服務。',
+    description: '重塑品牌視覺並導入響應式網頁設計，整合不動產銷售、都市更新與危老重建資訊，提升官網使用體驗',
   },
   {
     slug: 'hiring',

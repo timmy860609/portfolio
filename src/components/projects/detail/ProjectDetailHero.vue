@@ -95,7 +95,6 @@ const details = computed(() => [
   flex: none;
   padding: 11px 23px;
   font-family: 'Noto Sans TC', sans-serif;
-  font-weight: var(--font-weight-bold);
 }
 
 .project-detail-hero__meta {
