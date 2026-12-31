@@ -70,6 +70,12 @@ h3 {
   outline-offset: 4px;
 }
 
+@media (max-width: 767px) {
+  .home-article h3 {
+    color: white;
+  }
+}
+
 @media (min-width: 768px) and (hover: hover) and (pointer: fine) {
   .home-article__cover {
     filter: var(--cover-filter);
