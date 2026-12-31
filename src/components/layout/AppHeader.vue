@@ -592,7 +592,7 @@ nav.navigation--no-transition::before {
     font-size: var(--font-size-body-small);
     line-height: 1.5;
     order: 1;
-    padding: 8px;
+    padding: 8px 12px;
   }
 
   nav {
