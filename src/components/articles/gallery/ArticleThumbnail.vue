@@ -5,10 +5,12 @@ import { computed } from 'vue';
 const props = withDefaults(defineProps<{
   src: string;
   alt: string;
+  sizes?: string;
   scale?: number;
   position?: string;
   priority?: boolean;
 }>(), {
+  sizes: '(max-width: 767px) calc(100vw - 40px), 320px',
   scale: 1,
   position: 'center',
   priority: false,
@@ -24,7 +26,7 @@ const imageStyle = computed(() => ({
 <template>
   <div class="article-thumbnail">
     <img
-      v-bind="responsiveImage(src, '(max-width: 767px) calc(100vw - 40px), 320px')"
+      v-bind="responsiveImage(src, sizes)"
       :alt="alt"
       :style="imageStyle"
       :loading="priority ? 'eager' : 'lazy'"

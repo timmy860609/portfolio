@@ -89,7 +89,7 @@ const imageSizes = '(max-width: 767px) calc(100vw - 32px), (max-width: 1600px) c
 
 .project-card img {
   display: block;
-  filter: grayscale(1) brightness(0.58) contrast(1.15);
+  filter: var(--cover-filter);
   height: 100%;
   object-fit: contain;
   transition:

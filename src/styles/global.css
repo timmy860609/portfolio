@@ -3,6 +3,7 @@
 @import '@fontsource/montserrat/latin-600.css';
 @import '@fontsource/montserrat/latin-700.css';
 :root {
+  --cover-filter: grayscale(1) brightness(0.58) contrast(1.15);
   --color-accent: #00d9ff;
   --color-surface-muted: #f3f3f3;
   --color-text-primary: #323232;

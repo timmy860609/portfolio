@@ -91,9 +91,21 @@ const articlesBySlug = Object.fromEntries(
 ) as Record<string, ArticleItem>;
 
 export const homeArticles = [
-  'interactive-child-education',
-  'visual-design-collection',
-  'taoyuan-leopards-logo',
-  'accessible-design',
-  'tpvl-official-website',
-].map((slug) => articlesBySlug[slug]);
+  {
+    ...articlesBySlug['interactive-child-education'],
+    cover: '/images/home/articles/education.webp',
+    coverScale: 1.347,
+    coverPosition: '50% 72.2%',
+  },
+  {
+    ...articlesBySlug['accessible-design'],
+    cover: '/images/home/articles/accessibility.webp',
+    coverScale: 1.475,
+    coverPosition: '32.9% top',
+  },
+  {
+    ...articlesBySlug['tpvl-official-website'],
+    title: '臺灣職業排球聯盟官網上線啦！',
+    cover: '/images/home/articles/tpvl.webp',
+  },
+];

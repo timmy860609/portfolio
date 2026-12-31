@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { ArticleItem } from '../../../data/articles';
+import ArticleTags from './ArticleTags.vue';
 import ArticleThumbnail from './ArticleThumbnail.vue';
 import { withBase } from '../../../utils/basePath';
 
@@ -25,9 +26,7 @@ withDefaults(defineProps<ArticleItem & {
     />
     <div class="article-card__content">
       <div class="article-card__heading">
-        <div class="article-card__tags">
-          <span v-for="tag in tags" :key="tag"><b>#</b>{{ tag }}</span>
-        </div>
+        <ArticleTags :tags="tags" />
         <h2 class="app-card-heading">{{ title }}</h2>
       </div>
       <p class="app-card-description">{{ description }}</p>
@@ -58,23 +57,6 @@ withDefaults(defineProps<ArticleItem & {
   display: flex;
   flex-direction: column;
   gap: 8px;
-}
-
-.article-card__tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.article-card__tags span {
-  font-size: var(--font-size-body-small);
-  line-height: 1.5;
-  white-space: nowrap;
-}
-
-.article-card__tags b {
-  color: #00d9ff;
-  font-weight: var(--font-weight-semibold);
 }
 
 .article-card .app-card-heading {
