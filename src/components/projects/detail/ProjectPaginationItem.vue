@@ -42,6 +42,7 @@ withDefaults(
       <div class="project-pagination-item__summary">
         <ProjectTags
           :tags="item.tags"
+          :mobile-font-size="14"
           :align="direction === 'next' ? 'end' : 'start'"
         />
         <h2>{{ item.title }}</h2>
@@ -52,7 +53,7 @@ withDefaults(
         fit-content
         data-astro-prefetch="viewport"
       >
-        {{ label ?? (direction === 'previous' ? '上一個' : '下一個') }}
+        {{ label ?? (direction === 'previous' ? '上一個專案' : '下一個專案') }}
       </AppButton>
     </div>
   </article>
@@ -159,6 +160,10 @@ withDefaults(
 }
 
 @media (max-width: 767px) {
+  .project-pagination-item__summary :deep(.project-tags) {
+    gap: 8px;
+  }
+
   .project-pagination-item {
     gap: 12px;
     justify-content: space-between;

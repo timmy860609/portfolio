@@ -11,7 +11,7 @@ import AppSectionHeading from '../common/AppSectionHeading.vue';
         class="skills__intro"
         title="技能與專長"
         title-id="skills-title"
-        subtitle="兼顧用戶體驗與技術實作，使設計落實於產品中"
+        subtitle="兼顧使用者體驗與技術實作，使設計落實於產品中"
       />
 
       <div class="skills__list">

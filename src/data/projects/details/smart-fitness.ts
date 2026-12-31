@@ -10,12 +10,12 @@ const smartFitnessProject = projectsBySlug['smart-fitness'];
 const { assetPath, videoPath } = smartFitnessProject;
 
 export const smartFitnessHero = {
-  overview: '智慧健身App體驗設計',
+  overview: '智慧健身 App 體驗設計',
   challenge: '整合數位服務與實體場域',
-  outcome: '實際導入新加坡與台灣智慧無人健身場域',
+  outcome: '實際導入新加坡與臺灣智慧無人健身場域',
   tags: smartFitnessProject.tags,
   title: smartFitnessProject.detailTitle ?? smartFitnessProject.title,
-  year: '2022/02 -2022/06',
+  year: '2022/02 – 2022/06',
   showAction: false,
 };
 
@@ -63,7 +63,7 @@ export const smartFitnessResults: ProjectResultItem[] = [
 export const smartFitnessGoalsSection = {
   title: '設計目標',
   introduction:
-    'OSPACE 的體驗同時發生在線上與實體空間。App 不只是預約工具，也需要處理健身數據、會員管理與金流串接等需求。透過 OSPACE 串起每個旅程節點，用戶能從健身需求開始，銜接預約、進場與訓練，完成一站式服務；品牌也能透過會員方案、教練服務與運動數據，持續經營客群。',
+    'OSPACE 的體驗同時發生在線上與實體空間。App 不只是預約工具，也需要處理健身數據、會員管理與金流串接等需求。透過 OSPACE 串起每個旅程節點，使用者能從健身需求開始，銜接預約、進場與訓練，完成一站式服務；品牌也能透過會員方案、教練服務與運動數據，持續經營客群。',
   goals: smartFitnessGoals,
   accentColor: '#169b49',
   backgroundImage: `${assetPath}/goal-bg.webp`,
@@ -77,7 +77,7 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
   {
     title: '專案背景',
     introduction: [
-      '都市生活節奏與運動習慣逐漸分散，用戶對健身空間的需求也不再只集中於大型場館。使用時間是否彈性與保有隱私，成為重要課題；空間能否鄰近生活範圍，產生新的服務機會。',
+      '都市生活節奏與運動習慣逐漸分散，使用者對健身空間的需求也不再只集中於大型場館。使用時間是否彈性與保有隱私，成為重要課題；空間能否鄰近生活範圍，產生新的服務機會。',
     ],
     image: {
       src: `${assetPath}/pc-1.webp`,
@@ -92,7 +92,7 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
   {
     title: '智慧健身服務架構',
     introduction: [
-      'OSPACE 作為智慧健身服務的主要入口，整合多項功能，讓用戶從選擇健身地點到完成運動，都能在同一套流程中進行。',
+      'OSPACE 作為智慧健身服務的主要入口，整合多項功能，讓使用者從選擇健身地點到完成運動，都能在同一套流程中進行。',
     ],
     image: {
       src: `${assetPath}/pc-2.webp`,
@@ -105,7 +105,7 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
   {
     title: '讓健身更簡單、更快速',
     introduction: [
-      '為了讓用戶更快登入並使用 App，可綁定社群帳號，減少註冊時的操作負擔；首次使用時則透過偏好設定蒐集健身類型、時段與地區，作為後續個人化內容的依據。首頁集中呈現會員管理、推薦內容與場館預約，登入後即可掌握重點資訊。',
+      '為了讓使用者更快登入並使用 App，可綁定社群帳號，減少註冊時的操作負擔；首次使用時則透過偏好設定蒐集健身類型、時段與地區，作為後續個人化內容的依據。首頁集中呈現會員管理、推薦內容與場館預約，登入後即可掌握重點資訊。',
     ],
     image: {
       src: `${assetPath}/pc-3.webp`,
@@ -114,11 +114,11 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
     details: [
       {
         title: '支援社群登入',
-        description: '綁定社群帳號登入，縮短註冊流程，讓新用戶更快開始使用。',
+        description: '綁定社群帳號登入，縮短註冊流程，讓新使用者更快開始使用。',
       },
       {
         title: '個人喜好設定',
-        description: '蒐集用戶偏好，呈現符合個人需求的資訊。',
+        description: '蒐集使用者偏好，呈現符合個人需求的資訊。',
       },
       {
         title: '突顯關鍵資訊',
@@ -131,7 +131,7 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
   {
     title: '場館探索與預約',
     introduction: [
-      '為了協助用戶快速找到符合需求的健身空間，我將場館相關資訊重新梳理，並依照「探索、篩選、比較」的決策順序規劃。用戶可先瀏覽鄰近場館，再透過地區與器材條件縮小範圍，同時比較不同人數與使用方案的費用，減少反覆切換頁面的困擾。',
+      '為了協助使用者快速找到符合需求的健身空間，我將場館相關資訊重新梳理，並依照「探索、篩選、比較」的決策順序規劃。使用者可先瀏覽鄰近場館，再透過地區與器材條件縮小範圍，同時比較不同人數與使用方案的費用，減少反覆切換頁面的困擾。',
     ],
     image: {
       src: `${assetPath}/pc-4.webp`,
@@ -140,11 +140,11 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
     details: [
       {
         title: '設備條件篩選',
-        description: '依地區與訓練器材設定篩選條件，讓用戶快速找到符合運動需求的空間。',
+        description: '依地區與訓練器材設定篩選條件，讓使用者快速找到符合運動需求的空間。',
       },
       {
         title: '場館費用總覽',
-        description: '統整場館相關費用，讓用戶在預約前即可清楚了解。',
+        description: '統整場館相關費用，讓使用者在預約前即可清楚了解。',
       },
     ],
     detailMarkerColor: '#169b49',
@@ -153,7 +153,7 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
   {
     title: '點數與會員方案購買',
     introduction: [
-      '整合會員儲值與方案選擇，讓用戶可清楚比較方案，確認購買金額並付款。交易成功後即時更新點數或會員狀態，並提供場館預約入口。',
+      '整合會員儲值與方案選擇，讓使用者可清楚比較方案，確認購買金額並付款。交易成功後即時更新點數或會員狀態，並提供場館預約入口。',
     ],
     video: {
       src: `${videoPath}/vd-5-1280.mp4`,
@@ -168,13 +168,13 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
       height: 1094,
     },
     conclusion:
-      'OSPACE 提供點數儲值與會員方案兩種購買方式。我將方案內容作為重點資訊呈現；付款階段加入安全驗證，降低交易風險；完成購買後立即顯示新增點數與可預約場館，讓用戶直接進入下一步使用服務。',
+      'OSPACE 提供點數儲值與會員方案兩種購買方式。我將方案內容作為重點資訊呈現；付款階段加入安全驗證，降低交易風險；完成購買後立即顯示新增點數與可預約場館，讓使用者直接進入下一步使用服務。',
     density: 'compact',
   },
   {
     title: '多元預約與行程管理',
     introduction: [
-      '將場館、教練與課程整合於單一預約入口，讓用戶能依需求選擇服務，完成預約設定，並於送出前確認完整資訊。同時依「即將開始、已完成、已取消」分門別類，輕鬆掌握目前行程與安排下一次訓練。',
+      '將場館、教練與課程整合於單一預約入口，讓使用者能依需求選擇服務，完成預約設定，並於送出前確認完整資訊。同時依「即將開始、已完成、已取消」分門別類，輕鬆掌握目前行程與安排下一次訓練。',
     ],
     image: {
       src: `${assetPath}/pc-6.webp`,
@@ -183,7 +183,7 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
     details: [
       {
         title: '預約與課程總覽',
-        description: '即將到來的預約以卡片重點呈現，讓用戶快速掌握行程。',
+        description: '即將到來的預約以卡片重點呈現，讓使用者快速掌握行程。',
       },
       {
         title: '多工預約入口',
@@ -191,7 +191,7 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
       },
       {
         title: '預約紀錄狀態',
-        description: '依照即將開始、已完成與已取消分類預約紀錄，協助用戶清楚查看各項行程與狀態。',
+        description: '依照即將開始、已完成與已取消分類預約紀錄，協助使用者清楚查看各項行程與狀態。',
       },
     ],
     detailMarkerColor: '#169b49',
@@ -200,7 +200,7 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
   {
     title: '智慧場館控制與訓練管理',
     introduction: [
-      '場館的規劃重點，是依照用戶進入健身膠囊的過程，串聯時段、權限、設備與數據。系統會根據當下狀態開放對應功能，讓用戶從抵達到完成運動，都能透過 App 掌握場館情況；訓練結束後，系統呈現健身成果與訓練趨勢，使 OSPACE 成為連接實體場館與個人運動管理的核心工具。',
+      '場館的規劃重點，是依照使用者進入健身膠囊的過程，串聯時段、權限、設備與數據。系統會根據當下狀態開放對應功能，讓使用者從抵達到完成運動，都能透過 App 掌握場館情況；訓練結束後，系統呈現健身成果與訓練趨勢，使 OSPACE 成為連接實體場館與個人運動管理的核心工具。',
     ],
     video: {
       src: `${videoPath}/vd-7-1280.mp4`,
@@ -219,7 +219,7 @@ export const smartFitnessContentSections: ProjectContentSectionData[] = [
   {
     title: '專案成果',
     introduction: [
-      'OSPACE 是一套自動化健身管理的數位服務。設計涵蓋各項功能，串聯數位平台、實體場館與 IoT 設備，讓用戶能從加入會員一路完成健身，品牌也能透過會員與教練服務持續經營。',
+      'OSPACE 是一套自動化健身管理的數位服務。設計涵蓋各項功能，串聯數位平台、實體場館與 IoT 設備，讓使用者能從加入會員一路完成健身，品牌也能透過會員與教練服務持續經營。',
     ],
     image: {
       src: `${assetPath}/pc-8.webp`,

@@ -14,7 +14,7 @@ const props = withDefaults(
     symbol: '#',
     align: 'start',
     markerColor: '#00d9ff',
-    fontSize: 18,
+    fontSize: 16,
     mobileFontSize: 18,
   },
 );

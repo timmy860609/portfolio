@@ -35,7 +35,7 @@ export const articles: ArticleItem[] = [
       '將 WCAG、報讀順序、Focus 狀態與開發標註整合為共用規範，讓無障礙從設計階段就能被直接採用。',
     tags: ['A11y', 'WCAG', 'Accessibility'],
     cover: '/images/articles/article-cover/a11y-design.webp',
-    coverAlt: '視障用戶操作行動銀行無障礙介面',
+    coverAlt: '視障使用者操作行動銀行無障礙介面',
     detailHero: {
       heading: '無障礙設計元件庫',
       subtitle: '任何人都能快速上手，無痛使用的無障礙設計',
@@ -49,9 +49,9 @@ export const articles: ArticleItem[] = [
       '整合賽事資訊、球隊介紹、最新消息與票務資訊，打造兼具品牌形象與球迷互動體驗的官方網站。',
     tags: ['設計顧問', '專案溝通', '需求訪談'],
     cover: '/images/articles/article-cover/tpvl-web.webp',
-    coverAlt: '臺灣職業排球聯盟官網主視覺',
+    coverAlt: '臺灣職業排球聯盟官方網站主視覺',
     detailHero: {
-      heading: '臺灣職業排球聯盟官網',
+      heading: '臺灣職業排球聯盟官方網站',
       subtitle: '臺灣第一個職業排球聯盟開打！',
     },
     detailContent: tpvlWebsiteContent,

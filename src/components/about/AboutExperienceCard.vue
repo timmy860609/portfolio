@@ -31,13 +31,9 @@ defineProps<AboutExperienceProject>();
 
     <div class="experience-card__content">
       <h3>{{ title }}</h3>
-      <div class="experience-card__meta">
-        <span>{{ year }}</span>
-        <span class="experience-card__divider" aria-hidden="true"></span>
-        <ul aria-label="專案類型">
-          <li v-for="tag in tags" :key="tag">{{ tag }}</li>
-        </ul>
-      </div>
+      <ul class="experience-card__meta" aria-label="專案類型">
+        <li v-for="tag in tags" :key="tag">{{ tag }}</li>
+      </ul>
     </div>
   </article>
 </template>
@@ -129,21 +125,10 @@ defineProps<AboutExperienceProject>();
   display: flex;
   flex-wrap: wrap;
   font-size: var(--font-size-body-small);
-  gap: 14px;
-  line-height: 1.5;
-}
-
-.experience-card__divider {
-  background: #737373;
-  height: 16px;
-  width: 1px;
-}
-
-.experience-card ul {
-  display: flex;
   gap: 8px;
+  line-height: 1.5;
   list-style: none;
-  margin: 0;
+  margin: 8px 0 0;
   padding: 0;
 }
 
@@ -151,6 +136,12 @@ defineProps<AboutExperienceProject>();
   color: #00d9ff;
   content: '#';
   font-weight: var(--font-weight-semibold);
+}
+
+@media (max-width: 767px) {
+  .experience-card__meta {
+    margin-top: 6px;
+  }
 }
 
 @media (max-width: 620px) {
@@ -171,13 +162,5 @@ defineProps<AboutExperienceProject>();
     padding-bottom: 16px;
   }
 
-  .experience-card h3 {
-    font-size: 18px;
-  }
-
-  .experience-card__meta {
-    font-size: 16px;
-    gap: 8px;
-  }
 }
 </style>

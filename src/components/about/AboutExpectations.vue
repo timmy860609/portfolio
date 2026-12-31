@@ -1,13 +1,14 @@
 <script setup lang="ts">
 import AppButton from '../common/AppButton.vue';
 import AppSectionHeading from '../common/AppSectionHeading.vue';
+import { resume } from '../../data/site';
 import { aboutExpectations } from '../../data/about';
 import { trackAnalyticsEvent } from '../../utils/analytics';
 
 function trackResumeDownload() {
   trackAnalyticsEvent('resume_download', {
     file_name: aboutExpectations.resumeDownload,
-    link_text: '下載簡歷',
+    link_text: resume.label,
   });
 }
 </script>
@@ -47,7 +48,7 @@ function trackResumeDownload() {
           class="about-expectations__button"
           @click="trackResumeDownload"
         >
-          下載簡歷
+          {{ resume.label }}
         </AppButton>
       </div>
     </div>

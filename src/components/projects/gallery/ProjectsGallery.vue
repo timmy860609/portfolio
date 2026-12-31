@@ -164,7 +164,7 @@ const selectCategory = async (category: ProjectCategory, event: MouseEvent) => {
   <section
     ref="galleryElement"
     class="projects-gallery"
-    aria-label="精選專案"
+    aria-label="精選案例"
   >
     <div
       ref="tabsElement"

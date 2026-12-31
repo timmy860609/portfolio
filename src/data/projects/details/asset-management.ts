@@ -21,7 +21,7 @@ export default {
   },
   hero: {
     title: project.title,
-    year: '2026/8-9',
+    year: '2026/08 – 2026/09',
     tags: project.tags,
     overview: '企業官網改版與服務體驗優化',
     challenge: '讓業務資訊更易懂，方便使用者查找物件',
@@ -42,7 +42,7 @@ export default {
       {
         number: '02',
         title: '降低資訊理解門檻',
-        description: '透過視覺化呈現與資訊層級調整，提升業務內容的可讀性。',
+        description: '以視覺化呈現與資訊層級調整，提升業務內容的可讀性。',
       },
       {
         number: '03',
@@ -51,9 +51,11 @@ export default {
       },
     ],
     density: 'compact',
+    gridVariant: 'compact',
     backgroundImage: `${assetPath}/goal-bg.webp`,
-    backgroundColor: '#00458d',
-    accentColor: '#fff',
+    backgroundColor: '#00417a',
+    accentColor: '#e3decd',
+    headingColor: '#e3decd',
     textColor: '#fff',
   },
   sections: [
@@ -70,7 +72,7 @@ export default {
       introduction: [
         '重新規劃首頁的視覺與內容配置，透過清楚的資訊層級呈現企業定位及主要業務，讓使用者在進入網站時即可掌握服務方向。',
       ],
-      image: image(2, '新版桌機與手機首頁，提供不動產銷售及都更危老重建諮詢入口'),
+      image: image(2, '改版後的桌機版與手機版首頁，提供不動產銷售及都更危老重建諮詢入口'),
     },
     {
       title: '建立動態資料載入機制，提升使用體驗與後續維運效率',

@@ -12,7 +12,7 @@ const image = (fileName: string, alt: string) => ({
 export const accessibleDesignContent: ArticleDetailContentData = {
   sections: [
     {
-      title: '專案動機',
+      title: '專案背景',
       paragraphs: [
         '隨著資訊取得、公共服務與日常活動逐步轉移至網站及行動應用程式，數位介面是否能被順利理解與操作，開始影響每個人參與數位生活的機會。無障礙也從特定情境的補充設計，逐漸成為數位產品必須具備的基本條件。國際間普遍採用 W3C 制定的 WCAG 作為設計與檢核依據，從資訊感知、介面操作、內容理解與技術相容等方向，定義數位內容應具備的基本條件。',
       ],
@@ -27,7 +27,7 @@ export const accessibleDesignContent: ArticleDetailContentData = {
     {
       title: '設計目標',
       paragraphs: [
-        '視覺上清楚的介面，不一定能被輔助工具正確理解。缺乏語意標註時，螢幕閱讀器可能無法說明元件用途。報讀順序與畫面結構不一致時，用戶難以建立資訊脈絡。Focus 狀態、錯誤訊息與點擊範圍缺乏規範，也會增加定位和操作的困難。',
+        '視覺上清楚的介面，不一定能被輔助工具正確理解。缺乏語意標註時，螢幕閱讀器可能無法說明元件用途。報讀順序與畫面結構不一致時，使用者難以建立資訊脈絡。Focus 狀態、錯誤訊息與點擊範圍缺乏規範，也會增加定位和操作的困難。',
       ],
       gap: 56,
       goals: [
@@ -85,7 +85,7 @@ export const accessibleDesignContent: ArticleDetailContentData = {
         {
           title: '輪播圖片或卡片',
           description:
-            '動態變化內容會影響報讀流暢度，可讓用戶略過這些區塊，進入下一區塊。',
+            '動態變化內容會影響報讀流暢度，可讓使用者略過這些區塊，進入下一區塊。',
         },
         {
           title: '非必要動態／特效',
@@ -97,7 +97,7 @@ export const accessibleDesignContent: ArticleDetailContentData = {
     {
       title: '強化動態出現的提示訊息',
       paragraphs: [
-        '針對彈窗、表單錯誤與動態更新內容，定義 Focus 的移動規則。彈窗出現時，Focus 會立即移入並報讀內容，關閉後則返回原本的操作位置，避免用戶失去操作脈絡。當頁面載入新內容或後端檢核錯誤時，Focus 也會優先移至對應區塊，讓重要訊息能被即時發現，減少反覆尋找問題位置的負擔。',
+        '針對彈窗、表單錯誤與動態更新內容，定義 Focus 的移動規則。彈窗出現時，Focus 會立即移入並報讀內容，關閉後則返回原本的操作位置，避免使用者失去操作脈絡。當頁面載入新內容或後端檢核錯誤時，Focus 也會優先移至對應區塊，讓重要訊息能被即時發現，減少反覆尋找問題位置的負擔。',
       ],
       gap: 56,
       image: image(
@@ -118,7 +118,7 @@ export const accessibleDesignContent: ArticleDetailContentData = {
     {
       title: '集中顯示錯誤，快速找到問題欄位',
       paragraphs: [
-        '後端檢核完成後，將各欄位的錯誤集中顯示於頁面上方，並提供前往對應欄位的連結，讓用戶先掌握需要修正的內容，再依序完成處理。',
+        '後端檢核完成後，將各欄位的錯誤集中顯示於頁面上方，並提供前往對應欄位的連結，讓使用者先掌握需要修正的內容，再依序完成處理。',
       ],
       gap: 56,
       image: image(
@@ -129,7 +129,7 @@ export const accessibleDesignContent: ArticleDetailContentData = {
     {
       title: '依介面結構報讀，建立清晰的操作脈絡',
       paragraphs: [
-        '以用戶進入頁面後的理解順序為基礎，規劃介面的報讀路徑。從頁面標題與返回按鈕開始，接續重要提示與主要內容，最後再進入輔助操作及功能導覽，讓用戶能先確認所在位置，再依序掌握重點資訊與完成操作，避免報讀內容與畫面脈絡產生落差。',
+        '以使用者進入頁面後的理解順序為基礎，規劃介面的報讀路徑。從頁面標題與返回按鈕開始，接續重要提示與主要內容，最後再進入輔助操作及功能導覽，讓使用者能先確認所在位置，再依序掌握重點資訊與完成操作，避免報讀內容與畫面脈絡產生落差。',
       ],
       gap: 56,
       image: image(
@@ -140,11 +140,11 @@ export const accessibleDesignContent: ArticleDetailContentData = {
         {
           title: '01－標題或頁面名稱（H1）',
           description:
-            'App Header 通常為標題或頁面名稱，標題／H1 優先報讀，方便用戶確認位置。',
+            'App Header 通常為標題或頁面名稱，標題／H1 優先報讀，方便使用者確認位置。',
         },
         {
           title: '02－返回按鈕（Back Button）',
-          description: '用戶點擊返回按鈕時報讀「返回前一頁名稱」。',
+          description: '使用者點擊返回按鈕時報讀「返回前一頁名稱」。',
         },
         {
           title: '03－導覽頁籤（Tab）／通知或提示（Alert）',
@@ -161,7 +161,7 @@ export const accessibleDesignContent: ArticleDetailContentData = {
         },
         {
           title: '06－功能導覽（Navigation Bar）',
-          description: '底部導覽列讓用戶了解可切換的主要頁面。',
+          description: '底部導覽列讓使用者了解可切換的主要頁面。',
         },
       ],
     },

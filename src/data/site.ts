@@ -5,7 +5,7 @@ export type NavigationItem = {
 };
 
 export const resume = {
-  label: '下載簡歷',
+  label: '下載履歷',
   href: '/images/about/portfolio.pdf',
   download: 'portfolio.pdf',
 };

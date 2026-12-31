@@ -81,6 +81,7 @@ type CoverData = {
 };
 
 type GoalsData = {
+  gridVariant?: 'default' | 'compact';
   title: string;
   introduction: string;
   goals: ProjectGoalItem[];

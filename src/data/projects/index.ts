@@ -33,18 +33,17 @@ const entries: ProjectEntry[] = [
     title: '智慧健身膠囊 App',
     category: 'IoT 應用',
     tags: ['UI/UX'],
-    description: '以智慧設備串聯健身服務，整合場館預約、訓練內容與會員體驗，打造直覺便利的運動平台。',
+    description: '以 IoT 設備串聯健身服務，整合場館預約、訓練內容與會員體驗，打造直覺的數位健身平台。',
     detailTitle: 'OSPACE｜智慧健身膠囊 App',
   },
   {
     slug: 'mobile-bank',
     paginationOrder: 4,
     featuredOrder: 1,
-    title: '行動銀行2.0 App',
+    title: '行動銀行 2.0 App',
     category: '數位金融',
     tags: ['UI/UX', '視覺設計'],
-    description: '重新梳理行動金融服務與資訊架構，讓日常查詢、轉帳與理財操作更加清楚流暢。',
-    detailTitle: '行動銀行 2.0',
+    description: '梳理行動銀的操作與架構，打造直覺的個人金融服務。',
   },
   {
     slug: 'open-account',
@@ -53,7 +52,7 @@ const entries: ProjectEntry[] = [
     category: '數位金融',
     tags: ['UI/UX'],
     description:
-      '重新梳理線上開戶、預約開戶與帳戶升級流程，以清楚分流及一致的驗證架構降低金融申請負擔。',
+      '整合開戶與帳戶升級服務，優化申請流程及身分驗證體驗。',
     detailTitle: '線上開戶平台｜在家開戶免煩惱',
   },
   {
@@ -63,7 +62,7 @@ const entries: ProjectEntry[] = [
     category: '會員服務',
     tags: ['UI/UX', '視覺設計'],
     description:
-      '新規劃會員服務流程與資訊架構，提供更直覺的權益查詢、活動管理與專屬服務體驗。',
+      '優化會員服務流程，提升權益查詢與專屬服務的使用體驗。',
     detailTitle: 'VIP 會員平台｜質感生活，為你所選',
   },
   {
@@ -72,7 +71,7 @@ const entries: ProjectEntry[] = [
     title: '國際資產官方網站',
     category: '品牌視覺',
     tags: ['UI/UX', '前端開發'],
-    description: '重塑品牌視覺並導入響應式網頁設計，整合不動產銷售、都市更新與危老重建資訊，提升官網使用體驗',
+    description: '重塑品牌視覺並導入響應式網頁設計，整合不動產銷售、都市更新與危老重建資訊，提升官網使用體驗。',
   },
   {
     slug: 'hiring',
@@ -81,16 +80,16 @@ const entries: ProjectEntry[] = [
     title: '2026 人才招募網',
     category: '品牌視覺',
     tags: ['UI/UX', '前端開發'],
-    description: '整合職缺資訊與品牌溝通，以一致的數位體驗協助人才快速理解職涯機會。',
+    description: '彙整集團旗下各項招募計畫、正職與實習職缺，打造一站式人才招募平台。',
   },
   {
     slug: 'job-platform',
     paginationOrder: 7,
-    title: '履歷平台',
+    title: '金控履歷平台',
     category: '會員服務',
     tags: ['UI/UX', '前端開發'],
     description:
-      '重新整理職缺資訊、履歷建立與投遞流程，建立可跨裝置使用且能持續擴充的集團履歷平台。',
+      '改善職缺投遞過程的操作使用性，建立一致的跨裝置操作體驗。',
     detailTitle: '金控履歷平台｜求職一站搞定',
   },
   {
@@ -100,7 +99,7 @@ const entries: ProjectEntry[] = [
     title: '人力資源網',
     category: '品牌視覺',
     tags: ['UI/UX', '前端開發'],
-    description: '提升集團人才招募體驗，整合多項招募計畫，建立一致的品牌形象與資訊架構。',
+    description: '提升集團人才招募體驗，建立一致的品牌形象與招募架構。',
     detailTitle: '人力資源網｜加入我們，一起強大',
   },
   {
@@ -111,17 +110,15 @@ const entries: ProjectEntry[] = [
     category: '品牌視覺',
     tags: ['UI/UX', '視覺設計'],
     description: '以故事化與情境式內容將保險觀念融入生活情境，打造兼具品牌溝通與使用體驗的數位行銷網站。',
-    detailTitle: '人壽保足感平台',
   },
   {
     slug: 'iot-backend',
     paginationOrder: 10,
     featuredOrder: 4,
-    title: '智慧閘道器後台系統',
+    title: '智慧閘道器後台管理系統',
     category: 'IoT 應用',
     tags: ['UI/UX'],
-    description: '建立集中化管理平台，整合設備資訊、系統設定與監控功能，提升設備維護效率。',
-    detailTitle: '智慧閘道器後台管理系統',
+    description: '透過行動化介面，降低設備管理的場域限制，提升維護作業彈性。',
   },
   {
     slug: 'insurance-marketing',

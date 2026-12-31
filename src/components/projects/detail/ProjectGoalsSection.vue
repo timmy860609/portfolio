@@ -9,6 +9,7 @@ defineProps<{
   challenges?: string[];
   conclusion?: string;
   goals: ProjectGoalItem[];
+  gridVariant?: 'default' | 'compact';
   backgroundColor?: string;
   backgroundGradient?: string;
   backgroundImage?: string;
@@ -44,6 +45,7 @@ defineProps<{
 
     <ProjectGoalsGrid
       :goals="goals"
+      :variant="gridVariant"
       :background-color="backgroundColor"
       :background-gradient="backgroundGradient"
       :background-image="backgroundImage"

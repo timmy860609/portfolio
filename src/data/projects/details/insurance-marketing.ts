@@ -21,11 +21,11 @@ export const marketingCollectionCover = {
 
 export const marketingHero = {
   overview: '依業務需求設計與開發一頁式行銷網頁',
-  challenge: '0-1完成網站設計與開發，並協助交測上架',
-  outcome: '為集團完成並上線15+行銷網頁活專案',
+  challenge: '從 0 到 1 完成網站設計與開發，並協助測試與上線',
+  outcome: '為集團完成並上線 15 個以上的行銷活動網頁',
   title: marketingProject.title,
   tags: marketingProject.tags,
-  year: '2022–2026',
+  year: '2022 – 2026',
 };
 
 export const marketingProjects: MarketingProject[] = [
@@ -59,7 +59,7 @@ export const marketingProjects: MarketingProject[] = [
   },
   {
     title: '省利貸｜降息囉！',
-    description: '從「減少利息負擔」的直接利益出發，透過存股情境將降息效果具體化，讓用戶快速理解產品能帶來的幫助。',
+    description: '從「減少利息負擔」的直接利益出發，透過存股情境將降息效果具體化，讓使用者快速理解產品能帶來的幫助。',
     tags: ['UI/UX', '前端開發', '視覺設計'],
     image: `${assetPath}/rate-down.webp`,
     href: 'https://pse.is/9mgrv9',

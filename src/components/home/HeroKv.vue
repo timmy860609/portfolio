@@ -67,7 +67,7 @@ import { withBase } from '../../utils/basePath';
       <a
         class="hero-kv__scroll-cue"
         href="#featured-projects"
-        aria-label="向下捲動至代表專案"
+        aria-label="向下捲動至精選案例"
       >
         <span aria-hidden="true">Scroll</span>
         <svg width="20" height="12" viewBox="0 0 20 12" fill="none" aria-hidden="true">

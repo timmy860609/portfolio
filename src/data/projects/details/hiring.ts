@@ -18,7 +18,7 @@ export const hiringHero = {
   outcome: '簡化複雜招募需求，建立清晰求職路徑',
   tags: hiringProject.tags,
   title: hiringProject.detailTitle ?? hiringProject.title,
-  year: '2025/10-2026/01',
+  year: '2025/10 – 2026/01',
   showAction: true,
   actionLabel: '前往網站',
   actionHref: 'https://pse.is/9mgr32',
@@ -127,12 +127,12 @@ export const hiringContentSections: ProjectContentSectionData[] = [
     ],
     image: {
       src: `${assetPath}/pc-4.webp`,
-      alt: '正職人才招募網桌機與行動版介面',
+      alt: '正職人才招募網桌機版與手機版介面',
       width: 2880,
       height: 1680,
     },
     conclusion:
-      '面對數量多且名稱較長的計畫，在行動版採用橫向延伸的破格頁籤。透過水平滑動保留各選項的閱讀性與操作範圍。',
+      '面對數量多且名稱較長的計畫，在手機版採用橫向延伸的破格頁籤。透過水平滑動保留各選項的閱讀性與操作範圍。',
     density: 'results',
   },
   {
@@ -147,7 +147,7 @@ export const hiringContentSections: ProjectContentSectionData[] = [
       height: 1680,
     },
     conclusion:
-      '把較複雜的制度內容拆分為資訊卡片，協助用戶快速掌握各項計畫之間的差異。',
+      '把較複雜的制度內容拆分為資訊卡片，協助使用者快速掌握各項計畫之間的差異。',
     density: 'results',
   },
   {
@@ -172,7 +172,7 @@ export const hiringContentSections: ProjectContentSectionData[] = [
     ],
     image: {
       src: `${assetPath}/pc-6.webp`,
-      alt: '人才招募活動資訊與地點導覽的桌機及行動版畫面',
+      alt: '人才招募活動資訊與地點導覽的桌機版及手機版畫面',
       width: 2880,
       height: 1680,
     },
@@ -200,7 +200,7 @@ export const hiringContentSections: ProjectContentSectionData[] = [
     ],
     image: {
       src: `${assetPath}/pc-9.webp`,
-      alt: '實習學長姐心得分享的桌機與行動版頁面',
+      alt: '實習學長姐心得分享的桌機版與手機版頁面',
       width: 2880,
       height: 1680,
     },

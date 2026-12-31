@@ -18,7 +18,7 @@ export const hrOfficialHero = {
   outcome: '優化資訊閱讀層級並統一集團品牌體驗',
   tags: hrOfficialProject.tags,
   title: hrOfficialProject.detailTitle ?? hrOfficialProject.title,
-  year: '2025/8',
+  year: '2025/08',
   showAction: true,
   actionLabel: '前往網站',
   actionHref: 'https://pse.is/9mgr5x',
@@ -27,13 +27,13 @@ export const hrOfficialHero = {
 export const hrOfficialGoals = {
   title: '設計目標',
   introduction:
-    '這次優化希望將公司的人才理念轉化為具體且容易理解的內容，讓不同背景的用戶都能找到與自身需求相關的資訊。',
+    '這次優化希望將公司的人才理念轉化為具體且容易理解的內容，讓不同背景的使用者都能找到與自身需求相關的資訊。',
   goals: [
     {
       number: '01',
       title: '點出集團品牌價值',
       description:
-        '清楚呈現集團提供的職涯環境，讓用戶快速理解企業福利與待遇。',
+        '清楚呈現集團提供的職涯環境，讓使用者快速理解企業福利與待遇。',
     },
     {
       number: '02',
@@ -59,16 +59,16 @@ export const hrOfficialContentSections: ProjectContentSectionData[] = [
   {
     title: '專案背景',
     introduction: [
-      '金控人力資源網是對外傳達集團人才理念與發展制度的重要平台。但因資訊量龐大且層級關係不夠清楚，用戶難以快速掌握內容脈絡；介面元件的樣式與操作規則也缺乏一致性，整體視覺與集團品牌形象存在明顯差異。',
+      '金控人力資源網是對外傳達集團人才理念與發展制度的重要平台。但因資訊量龐大且層級關係不夠清楚，使用者難以快速掌握內容脈絡；介面元件的樣式與操作規則也缺乏一致性，整體視覺與集團品牌形象存在明顯差異。',
     ],
     image: {
       src: `${assetPath}/pc-1.webp`,
-      alt: '舊版人力資源網桌機與行動版介面',
+      alt: '舊版人力資源網桌機版與手機版介面',
       width: 2880,
       height: 1680,
     },
     conclusion:
-      '本次設計重新梳理不同性質的人力資源資訊，統一介面元件與視覺語言，並透過資訊視覺化聚焦重點訊息。讓用戶能從企業文化開始認識，再逐步了解職涯發展、員工照護，同時強化網站與集團品牌的一致性。',
+      '本次設計重新梳理不同性質的人力資源資訊，統一介面元件與視覺語言，並透過資訊視覺化聚焦重點訊息。讓使用者能從企業文化開始認識，再逐步了解職涯發展、員工照護，同時強化網站與集團品牌的一致性。',
     density: 'caption',
   },
   {
@@ -86,11 +86,11 @@ export const hrOfficialContentSections: ProjectContentSectionData[] = [
   {
     title: '一站式整合跨集團職缺引導入口',
     introduction: [
-      '集團旗下共有五間子公司，各公司皆有主推的招募計畫。因此設計上以標籤突顯計畫所需的技能及產業類別，每張計畫卡片也能引導至人才招募網的對應頁面，讓用戶進一步了解計畫內容與待遇。',
+      '集團旗下共有五間子公司，各公司皆有主推的招募計畫。因此設計上以標籤突顯計畫所需的技能及產業類別，每張計畫卡片也能引導至人才招募網的對應頁面，讓使用者進一步了解計畫內容與待遇。',
     ],
     image: {
       src: `${assetPath}/pc-3.webp`,
-      alt: '集團招募計畫的桌機與行動版卡片介面',
+      alt: '集團招募計畫的桌機版與手機版卡片介面',
       width: 2880,
       height: 1680,
     },
@@ -98,7 +98,7 @@ export const hrOfficialContentSections: ProjectContentSectionData[] = [
   {
     title: '整合各子公司職缺，保留既有招募系統',
     introduction: [
-      '除了重點招募外，下方的集團職缺區塊也提供各子公司常態性職缺的入口，讓用戶不必透過搜尋引擎逐一查找。這項設計也保留各子公司原有的招募系統，無須強制整併後端資料，降低平台改造成本。',
+      '除了重點招募外，下方的集團職缺區塊也提供各子公司常態性職缺的入口，讓使用者不必透過搜尋引擎逐一查找。這項設計也保留各子公司原有的招募系統，無須強制整併後端資料，降低平台改造成本。',
     ],
     image: {
       src: `${assetPath}/pc-4.webp`,
@@ -120,13 +120,13 @@ export const hrOfficialContentSections: ProjectContentSectionData[] = [
       height: 1680,
     },
     conclusion:
-      '將抽象的制度轉化為視覺架構，呈現職級能力與發展方向的關係，讓用戶更具體地了解人才如何在組織內持續成長。',
+      '將抽象的制度轉化為視覺架構，呈現職級能力與發展方向的關係，讓使用者更具體地了解人才如何在組織內持續成長。',
     density: 'caption',
   },
   {
     title: '整合五大學習領域，呈現持續成長資源',
     introduction: [
-      '將企業內部學習資源重新整理，相較於直接列出大量課程，五大分類能先建立清楚的學習輪廓，讓用戶快速理解公司不只重視金融專業，也關注其他跨領域職能。',
+      '將企業內部學習資源重新整理，相較於直接列出大量課程，五大分類能先建立清楚的學習輪廓，讓使用者快速理解公司不只重視金融專業，也關注其他跨領域職能。',
     ],
     image: {
       src: `${assetPath}/pc-6.webp`,
@@ -139,7 +139,7 @@ export const hrOfficialContentSections: ProjectContentSectionData[] = [
   {
     title: '簡化制度規章，員工權益一目瞭然',
     introduction: [
-      '健康福祉透過生活情境重新組織福利內容，用戶不必逐條閱讀制度，也能理解各項福利措施與權益。',
+      '健康福祉透過生活情境重新組織福利內容，使用者不必逐條閱讀制度，也能理解各項福利措施與權益。',
     ],
     image: {
       src: `${assetPath}/pc-7.webp`,
@@ -152,7 +152,7 @@ export const hrOfficialContentSections: ProjectContentSectionData[] = [
   {
     title: '專案成果',
     introduction: [
-      '新版人力資源網將原本性質不同的內容，重整為具有連續閱讀脈絡的人力資源平台。用戶能從企業理念開始，逐步了解人才培育、學習資源與員工照護，最後再依照自身背景選擇合適的招募計畫或子公司職缺。',
+      '新版人力資源網將原本性質不同的內容，重整為具有連續閱讀脈絡的人力資源平台。使用者能從企業理念開始，逐步了解人才培育、學習資源與員工照護，最後再依照自身背景選擇合適的招募計畫或子公司職缺。',
     ],
     image: {
       src: `${assetPath}/pc-8.webp`,

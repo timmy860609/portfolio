@@ -30,7 +30,7 @@ defineProps<MarketingProject>();
     </div>
 
     <figure>
-      <img v-bind="responsiveImage(image, '(max-width: 767px) calc(100vw - 40px), 540px')" :alt="`${title}網站預覽`" width="1080" height="720" loading="lazy" />
+      <img v-bind="responsiveImage(image, '(max-width: 767px) calc(100vw - 40px), 540px')" :alt="`「${title}」網站預覽`" width="1080" height="720" loading="lazy" />
     </figure>
   </article>
 </template>

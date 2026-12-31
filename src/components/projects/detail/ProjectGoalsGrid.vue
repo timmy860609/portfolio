@@ -1,12 +1,13 @@
 <script setup lang="ts">
+import '@fontsource/sora/latin-600.css';
 import { computed } from 'vue';
 import type { ProjectGoalItem } from '../../../types/project';
 import { withBase } from '../../../utils/basePath';
-import AppContentHeading from '../../common/AppContentHeading.vue';
 
 const props = withDefaults(
   defineProps<{
     goals: ProjectGoalItem[];
+    variant?: 'default' | 'compact';
     accentColor?: string;
     accentGradient?: string;
     backgroundColor?: string;
@@ -41,24 +42,23 @@ const gridStyle = computed(() => ({
 <template>
   <ol
     class="project-goals-grid"
-    :class="{ 'project-goals-grid--gradient': accentGradient }"
+    :class="{
+      'project-goals-grid--gradient': accentGradient,
+      'project-goals-grid--compact': variant === 'compact',
+    }"
     :style="gridStyle"
   >
     <li v-for="goal in goals" :key="goal.number">
       <span>{{ goal.number }}</span>
-      <AppContentHeading
-        class="project-goals-grid__content"
-        :title="goal.title"
-        :introduction="goal.description"
-        heading-tag="h3"
-        spacing="compact"
-      />
+      <h3 class="project-goals-grid__title">{{ goal.title }}</h3>
+      <p class="project-goals-grid__description">{{ goal.description }}</p>
     </li>
   </ol>
 </template>
 
 <style scoped>
 .project-goals-grid {
+  --goal-title-size: 24px;
   background-color: var(--goal-background);
   background-position: center;
   background-repeat: no-repeat;
@@ -76,26 +76,35 @@ const gridStyle = computed(() => ({
 .project-goals-grid > li {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 0;
   min-width: 0;
 }
 
 .project-goals-grid span {
+  color: var(--goal-accent);
   font-size: var(--font-size-item-heading);
   font-weight: var(--font-weight-bold);
   line-height: 1.35;
 }
 
-.project-goals-grid span {
-  color: var(--goal-accent);
+.project-goals-grid__title {
+  color: var(--goal-heading);
+  font-size: var(--goal-title-size);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.5;
+  margin: 0;
 }
 
-.project-goals-grid__content {
-  color: var(--goal-heading);
+.project-goals-grid__description {
+  color: var(--goal-text);
+  font-size: var(--content-body-font-size);
+  letter-spacing: var(--content-copy-letter-spacing, 0.9px);
+  line-height: 1.6;
+  margin: 0;
 }
 
 .project-goals-grid--gradient span,
-.project-goals-grid--gradient :deep(.app-content-heading__title) {
+.project-goals-grid--gradient .project-goals-grid__title {
   background-image: var(--goal-accent-gradient);
   background-repeat: no-repeat;
   background-size: 100% 100%;
@@ -105,16 +114,32 @@ const gridStyle = computed(() => ({
   -webkit-text-fill-color: transparent;
 }
 
-.project-goals-grid--gradient :deep(.app-content-heading__title) {
+.project-goals-grid--gradient .project-goals-grid__title {
   width: fit-content;
 }
 
-.project-goals-grid__content :deep(.app-content-heading__introduction) {
-  color: var(--goal-text);
+.project-goals-grid--compact span {
+  font-family: 'Sora', sans-serif;
+  font-weight: var(--font-weight-semibold);
+  line-height: 1.25;
+}
+
+.project-goals-grid--compact .project-goals-grid__title {
+  font-family: 'Noto Sans TC', sans-serif;
+}
+
+.project-goals-grid--compact .project-goals-grid__description {
+  font-family: 'PingFang TC', 'Noto Sans TC', sans-serif;
+  font-size: var(--font-size-body-small);
+  letter-spacing: normal;
+  line-height: 1.5;
+  margin-top: 12px;
+  text-align: justify;
 }
 
 @media (max-width: 767px) {
   .project-goals-grid {
+    --goal-title-size: 20px;
     border-radius: 16px;
     gap: 28px;
     grid-template-columns: 1fr;

@@ -190,7 +190,7 @@ onBeforeUnmount(() => {
     <div class="featured__inner">
       <AppSectionHeader
         class="featured__header"
-        title="代表專案"
+        title="精選案例"
         title-id="featured-title"
         subtitle="歡迎深入了解我的設計過程和思考方式"
         tone="dark"
@@ -202,7 +202,7 @@ onBeforeUnmount(() => {
             size="s-wide"
             fit-content
           >
-            更多專案
+            更多案例
           </AppButton>
 
           <div class="featured__arrows">
@@ -216,7 +216,7 @@ onBeforeUnmount(() => {
         class="featured__carousel"
         :class="{ 'featured__carousel--dragging': isDragging }"
         aria-roledescription="輪播"
-        aria-label="代表專案"
+        aria-label="精選案例"
         @pointerdown="startDrag"
         @pointermove="moveDrag"
         @pointerup="endDrag"

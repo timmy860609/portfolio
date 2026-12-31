@@ -37,7 +37,7 @@ const toAvif = (source?: string) => source?.replace(/\.webp$/i, '.avif');
             :src="withBase(image)"
             :srcset="imageSmall && imageWidth > 960 ? `${withBase(imageSmall)} 960w, ${withBase(image)} ${imageWidth}w` : undefined"
             sizes="(max-width: 767px) calc(100vw - 32px), (max-width: 1024px) calc((100vw - 104px) / 2), 444px"
-            :alt="`${title}專案封面`"
+            :alt="`「${title}」專案封面`"
             :width="imageWidth"
             :height="imageHeight"
             :loading="priority ? 'eager' : 'lazy'"

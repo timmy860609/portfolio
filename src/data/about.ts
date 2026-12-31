@@ -58,7 +58,7 @@ export const aboutExperienceSection = {
       company: '方閣設計',
       companyLogo: '/images/about/experience/fangge-logo.svg',
       role: '個人接案',
-      period: '2021/02–2026/02',
+      period: '2021/02 – 2026/02',
       description:
         '在學期間創立「方閣設計」進行接案，從需求溝通到設計執行累積跨領域經驗，並逐步拓展至金融與運動科技等產業，確立投入數位產品設計的方向。',
       projects: [
@@ -70,11 +70,11 @@ export const aboutExperienceSection = {
           imageAlt: '嘉立富財富管理 App 畫面',
         },
         {
-          title: 'TPVL 臺灣職排官網',
+          title: 'TPVL 臺灣職業排球聯盟官方網站',
           year: '2025',
           tags: ['專案規劃'],
           image: '/images/about/experience/tpvl.png',
-          imageAlt: 'TPVL 臺灣職業排球聯盟官網畫面',
+          imageAlt: 'TPVL 臺灣職業排球聯盟官方網站畫面',
         },
         {
           title: '桃園飛將雲豹隊徽',
@@ -91,23 +91,23 @@ export const aboutExperienceSection = {
       company: '晶錡微電子',
       companyLogo: '/images/about/experience/acs-logo.svg',
       role: '晶錡微電子',
-      period: '2021/10–2022/08',
+      period: '2021/10 – 2022/08',
       description:
-        '參與各式裝置之用戶介面設計與專案規劃，協助不同產業運用物聯網系統提高空間營運效能，透過用戶研究，分析用戶的需求及痛點，規劃平台系統與架構。',
+        '參與各式裝置之使用者介面設計與專案規劃，協助不同產業運用物聯網系統提高空間營運效能，透過使用者研究分析需求與痛點，規劃平台系統與架構。',
       projects: [
         {
-          title: 'OSPACE App',
+          title: projectsBySlug['smart-fitness'].title,
           year: '2022',
           tags: ['UI/UX'],
           image: '/images/about/experience/ospace.png',
-          imageAlt: 'OSPACE App 畫面',
+          imageAlt: `${projectsBySlug['smart-fitness'].title} 畫面`,
         },
         {
-          title: '智慧閘道器後台管理系統',
+          title: projectsBySlug['iot-backend'].title,
           year: '2021',
           tags: ['UI/UX'],
           image: '/images/about/experience/iot-back.png',
-          imageAlt: '智慧閘道器後台管理系統畫面',
+          imageAlt: `${projectsBySlug['iot-backend'].title}畫面`,
         },
         {
           title: '智慧商辦場域規劃與建置',
@@ -124,27 +124,27 @@ export const aboutExperienceSection = {
       companyLogo: '/images/about/experience/fintech-logo.svg',
       role: '金控',
       roleImage: '/images/about/experience/company-name.webp',
-      period: '2022/09–Present',
+      period: '2022/09 – 至今',
       description:
         '負責金控旗下五大子公司的數位平台設計與開發，依業務需求規劃符合使用情境的操作介面，同時支援行銷視覺與前端開發。',
       projects: [
         {
           title: projectsBySlug['mobile-bank'].title,
-          year: '2022–2025',
+          year: '2022 – 2025',
           tags: ['UI/UX', '視覺設計'],
           image: '/images/about/experience/mobile-bank.png',
           imageAlt: `${projectsBySlug['mobile-bank'].title} 畫面`,
         },
         {
-          title: '線上開戶平台',
+          title: projectsBySlug['open-account'].title,
           year: '2024',
           tags: ['UI/UX'],
           image: '/images/about/experience/open-account.png',
-          imageAlt: '線上開戶平台畫面',
+          imageAlt: `${projectsBySlug['open-account'].title}畫面`,
         },
         {
           title: '集團設計系統',
-          year: '2022–2026',
+          year: '2022 – 2026',
           tags: ['UI/UX', '前端開發'],
           image: '/images/about/experience/design-system.png',
           imageAlt: '集團設計系統畫面',

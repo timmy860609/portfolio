@@ -41,7 +41,7 @@ export const homeHero = {
   logo: '/WebCI/ci-logo.svg',
   logoAlt: 'Timmy Lee',
   tagline: '以設計梳理體驗，用前端實現細節',
-  description: '具備5年數位產品設計經驗，兼顧設計與前端實作能力',
+  description: '具備 5 年數位產品設計經驗，兼顧設計與前端實作能力',
 };
 
 export const featuredProjects: FeaturedProjectContent[] = projects
@@ -58,7 +58,7 @@ export const skills: Skill[] = [
   {
     title: '數位產品設計',
     tags: ['Figma', 'Adobe Suite'],
-    description: '透過用戶研究、設計思維與互動設計，打造兼具美觀與高可用性的數位產品。',
+    description: '透過使用者研究、設計思維與互動設計，打造兼具美觀與高可用性的數位產品。',
   },
   {
     title: '前端介面開發',

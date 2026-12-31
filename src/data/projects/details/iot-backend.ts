@@ -14,7 +14,7 @@ export const iotGatewayCover = {
 
 export const iotGatewayHero = {
   overview: '優化後台系統於行動裝置之體驗',
-  challenge: '降低IoT資訊的理解與操作成本',
+  challenge: '降低 IoT 資訊的理解與操作成本',
   outcome: '建立以行動裝置快速部署場域的管理介面',
   tags: iotGatewayProject.tags,
   title: iotGatewayProject.detailTitle ?? iotGatewayProject.title,
@@ -153,7 +153,7 @@ export const iotGatewayContentSections: ProjectContentSectionData[] = [
   {
     title: '專案成果',
     introduction: [
-      '後台管理系統將 IoT 設備的參數整合至手機端，使工程人員抵達場域後，也能進行基礎除錯。重新梳理功能層級與操作順序，讓原本偏向工程端的技術資訊，更符合實際部署與維護情境。',
+      '後台管理系統將 IoT 設備的參數整合至手機版介面，使工程人員抵達場域後，也能進行基礎除錯。重新梳理功能層級與操作順序，讓原本偏向工程端的技術資訊，更符合實際部署與維護情境。',
     ],
     image: {
       src: `${assetPath}/pc-5.webp`,

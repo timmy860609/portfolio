@@ -10,9 +10,9 @@ defineProps<ProjectPaginationData>();
     class="article-pagination"
     :previous="previous"
     :next="next"
-    aria-label="其他專欄"
-    previous-label="上一個"
-    next-label="下一個"
+    aria-label="其他文章"
+    previous-label="上一篇"
+    next-label="下一篇"
     variant="article"
   />
 </template>

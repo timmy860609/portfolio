@@ -7,7 +7,7 @@ const { assetPath } = vipMemberPlatformProject;
 export const vipMemberPlatformCover = {
   src: `${assetPath}/project-cover.webp`,
   mobileSrc: `${assetPath}/project-cover-m.webp`,
-  alt: 'VIP 會員平台桌機與行動版專案主視覺',
+  alt: 'VIP 會員平台桌機版與手機版專案主視覺',
   width: 5760,
   height: 1440,
 };
@@ -19,7 +19,7 @@ export const vipMemberPlatformHero = {
   tags: vipMemberPlatformProject.tags,
   title:
     vipMemberPlatformProject.detailTitle ?? vipMemberPlatformProject.title,
-  year: '2025/8-9',
+  year: '2025/08 – 2025/09',
   showAction: true,
   actionLabel: '前往網站',
   actionHref: 'https://reurl.cc/gNDqvR',
@@ -28,7 +28,7 @@ export const vipMemberPlatformHero = {
 export const vipMemberPlatformGoals = {
   title: '設計目標',
   introduction:
-    '重新定義會員平台的資訊架構，依使用需求歸納功能層級，解決既有入口重複及導覽關係不明的問題。同時導入響應式版型與一致的操作規則，讓用戶在不同裝置上都能快速確認會員狀態。',
+    '重新定義會員平台的資訊架構，依使用需求歸納功能層級，解決既有入口重複及導覽關係不明的問題。同時導入響應式版型與一致的操作規則，讓使用者在不同裝置上都能快速確認會員狀態。',
   goals: [
     {
       number: '01',
@@ -86,11 +86,11 @@ export const vipMemberPlatformContentSections: ProjectContentSectionData[] = [
   {
     title: '全新首頁層級，讓服務內容清楚呈現',
     introduction: [
-      '首頁先透過主視覺建立 VIP 會員平台的品牌識別，也為會員資訊保留足夠的空間，用戶進入網站後能立即聚焦會員狀態與專屬服務。',
+      '首頁先透過主視覺建立 VIP 會員平台的品牌識別，也為會員資訊保留足夠的空間，使用者進入網站後能立即聚焦會員狀態與專屬服務。',
     ],
     image: {
       src: `${assetPath}/pc-3.webp`,
-      alt: 'VIP 會員平台桌機與行動版首頁資訊層級',
+      alt: 'VIP 會員平台桌機版與手機版首頁資訊層級',
       width: 2880,
       height: 1680,
     },
@@ -99,7 +99,7 @@ export const vipMemberPlatformContentSections: ProjectContentSectionData[] = [
   {
     title: '依會員資格與點數狀態顯示對應資訊',
     introduction: [
-      '登入後，系統會依照用戶是否具備 VIP 資格，以及是否有即將到期的點數，變更會員資訊。以下圖為例：除了會員星等與累積點數外，進一步顯示本年度到期點數，提醒會員於期限內使用。',
+      '登入後，系統會依照使用者是否具備 VIP 資格，以及是否有即將到期的點數，變更會員資訊。以下圖為例：除了會員星等與累積點數外，進一步顯示本年度到期點數，提醒會員於期限內使用。',
     ],
     image: {
       src: `${assetPath}/pc-4.webp`,
@@ -112,7 +112,7 @@ export const vipMemberPlatformContentSections: ProjectContentSectionData[] = [
   {
     title: '盤點會員資料狀態，建立一致的顯示規則',
     introduction: [
-      '依照會員資格、星等、點數與到期情況，盤點可能出現的資料組合，並整理會員卡片在各種狀態下的顯示方式。透過欄位規則與資訊優先順序，讓用戶快速掌握目前資格與點數狀態。',
+      '依照會員資格、星等、點數與到期情況，盤點可能出現的資料組合，並整理會員卡片在各種狀態下的顯示方式。透過欄位規則與資訊優先順序，讓使用者快速掌握目前資格與點數狀態。',
     ],
     image: {
       src: `${assetPath}/pc-5.webp`,
