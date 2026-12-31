@@ -88,7 +88,7 @@ const details = computed(() => [
   line-height: 1.2;
   margin: 0;
   overflow-wrap: anywhere;
-  text-wrap: balance;
+  text-wrap: wrap;
 }
 
 .project-detail-hero .project-detail-hero__action {
