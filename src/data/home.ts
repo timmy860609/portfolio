@@ -41,7 +41,7 @@ export const homeHero = {
   logo: '/WebCI/ci-logo.svg',
   logoAlt: 'Timmy Lee',
   tagline: '以設計梳理體驗，用前端實現細節',
-  description: '具備 5 年產品設計經驗，兼顧設計與前端實作能力',
+  descriptions: ['具備 5 年產品設計經驗', '兼顧設計與前端實作能力'],
 };
 
 export const featuredProjects: FeaturedProjectContent[] = projects

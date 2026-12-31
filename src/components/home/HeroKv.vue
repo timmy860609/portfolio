@@ -47,7 +47,9 @@ import { withBase } from '../../utils/basePath';
           <LogoPathAnimation class="hero-kv__logo" :label="homeHero.logoAlt" />
           <h1 id="hero-tagline">{{ homeHero.tagline }}</h1>
         </div>
-        <p class="hero-kv__description">{{ homeHero.description }}</p>
+        <p class="hero-kv__description">
+          <span v-for="line in homeHero.descriptions" :key="line">{{ line }}</span>
+        </p>
         <div class="hero-kv__actions">
           <AppButton
             :href="resume.href"
@@ -164,7 +166,8 @@ import { withBase } from '../../utils/basePath';
 
 .hero-kv__description {
   color: var(--color-text-secondary);
-  font-size: clamp(18px, 1.4vw, 20px);
+  display: grid;
+  font-size: 24px;
   line-height: 1.5;
   margin: 8px 0 0;
   text-align: center;
@@ -201,8 +204,40 @@ import { withBase } from '../../utils/basePath';
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .hero-kv__description {
+    --slide-interval: 3s;
+    overflow: hidden;
+  }
+
+  .hero-kv__description span {
+    grid-area: 1 / 1;
+    opacity: 0;
+    animation: hero-description calc(2 * var(--slide-interval)) ease-in-out infinite;
+  }
+
+  .hero-kv__description span:nth-child(2) {
+    animation-delay: var(--slide-interval);
+  }
+
   .hero-kv__scroll-cue svg {
     animation: scroll-hint 2.8s ease-in-out infinite;
+  }
+}
+
+@keyframes hero-description {
+  0% {
+    opacity: 0;
+    transform: translateY(0.6em);
+  }
+
+  8%, 42% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  50%, 100% {
+    opacity: 0;
+    transform: translateY(-0.6em);
   }
 }
 
@@ -226,6 +261,12 @@ import { withBase } from '../../utils/basePath';
   outline: 2px solid currentColor;
   outline-offset: 2px;
   border-radius: 8px;
+}
+
+@media (width > 1024px) {
+  .hero-kv__actions .app-button {
+    font-size: 20px;
+  }
 }
 
 @media (max-width: 1024px) {
@@ -291,7 +332,7 @@ import { withBase } from '../../utils/basePath';
   }
 
   .hero-kv__description {
-    font-size: clamp(14px, 3.5vw, 16px);
+    font-size: 18px;
     text-wrap: wrap;
   }
 }
